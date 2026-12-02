@@ -2,16 +2,16 @@ const {creer} = require(__dirname + '/cours_en_quiz.js');
 
 // cartes : 0 = ▲ ROUGE · 1 = ◆ BLEUE · 2 = ● ORANGE · 3 = ■ VERTE
 const S = {
- dossier:'S12-le-jeu-dit-pourquoi',
+ dossier:'S13-le-jeu-dit-pourquoi',
  fichier:'cours-en-quiz',
- titre:'Séance 12 — Le jeu dit enfin pourquoi',
+ titre:'Séance 13 — Le jeu dit enfin pourquoi',
  heureRegle:'12 h 13',
  ouverture:{
-   kicker:'SÉANCE 12  ·  SAMEDI 28 NOVEMBRE',
+   kicker:'SÉANCE 13',
    titre:'LE JEU DIT\nENFIN POURQUOI',
    titreTaille:46, titreH:1.6,
    sous:'Quatre manches. Des cartes en l\'air, et les mains sur le clavier.',
-   promesse:'La semaine dernière, on a compris le mot.\nAujourd\'hui, on le met dans le jeu.',
+   promesse:'On a compris le mot, et on l\'a même pratiqué ailleurs.\nAujourd\'hui, on le met enfin dans le jeu.',
    note:'Affichée pendant qu\'ils s\'installent. Sur chaque poste : Thonny, le jeu de chacun ouvert, '
      + 'ET UNE FEUILLE DE PAPIER AVEC UN STYLO. C\'est ce qui a interrompu la dernière séance : on ne recommence pas.'},
 

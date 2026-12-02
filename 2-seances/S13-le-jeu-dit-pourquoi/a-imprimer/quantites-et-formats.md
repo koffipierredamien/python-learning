@@ -1,4 +1,4 @@
-# 🖨️ Ce qu'il faut imprimer pour la séance 12 (28 novembre)
+# 🖨️ Ce qu'il faut imprimer pour la séance 13 (5 décembre)
 
 | Quantité | Document | Format | Papier |
 |---|---|---|---|

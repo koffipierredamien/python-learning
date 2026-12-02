@@ -94,7 +94,7 @@ Pas au meilleur : AU PREMIER.
              ("—", "**Les 4 cartes de couleur** (▲ rouge · ◆ bleue · ● orange · ■ verte) : tout le quiz repose dessus, vérifiez qu'elles sont sur les 8 postes"),
              ("—", "**De quoi occuper ceux qui vont vite** : les lignes ⭐ sont dans le quiz, et l'exercice ⭐ LE PRIX DU TICKET est prêt dans `a-envoyer/`")]),
 
- dict(num=12, date="28 novembre",
+ dict(num=13, date="5 décembre",
    deck="cours-en-quiz.pptx",
    extra="| **8** (1 par poste) | [`exercice-le-bulletin.pdf`](../a-envoyer/exercice-le-bulletin.pdf) | A4 portrait, **recto-verso** | ordinaire |",
    note_aide="⚠️ **Le cours se fait dans le quiz projeté : la feuille ne sert qu'à côté du clavier.** C'est le même aide-mémoire que la séance précédente : si vous l'avez déjà imprimé, il ressert tel quel.",
@@ -118,7 +118,7 @@ for s in S:
                      note_aide=s["note_aide"], tableau=s["tableau"], materiel=mat)
     dossier = {6: "S06-le-plateau-se-souvient", 7: "S07-la-case-occupee", 9: "S09-et-ou",
                10: "S10-la-boucle", 11: "S11-les-trois-chemins",
-               12: "S12-le-jeu-dit-pourquoi"}[s["num"]]
+               13: "S13-le-jeu-dit-pourquoi"}[s["num"]]
     if not os.path.isdir(os.path.join(BASE, dossier)):
         print("IGNORE (seance retiree du parcours) :", dossier); continue
     chemin = os.path.join(BASE, dossier, "a-imprimer", "quantites-et-formats.md")

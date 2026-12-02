@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Le Climatiseur</title>
+<style>
+ html,*{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-sizing:border-box}
+ @page{size:A4 portrait;margin:0}
+ body{margin:0;padding:7mm 8mm;font-family:"Trebuchet MS",Verdana,sans-serif;
+      font-size:10.4pt;color:#14142b;background:#fff;line-height:1.4}
+ .saut{page-break-before:always}
+ .mono{font-family:"Courier New",monospace;font-weight:bold;background:#f0f0f6;
+       padding:.3mm 1mm;border-radius:1mm}
+ .band{background:#12122a;color:#fff;border-radius:3mm;padding:3.4mm 5mm;margin-bottom:3.2mm}
+ .band h1{font-size:21pt;margin:0 0 1.4mm}
+ .band .s{font-size:10.4pt;color:#b8b8d0;line-height:1.42}
+ h2{font-size:11.6pt;background:#6b2d8f;color:#fff;padding:1.4mm 4mm;margin:0 0 2.6mm;
+    border-radius:2mm}
+ h2.v{background:#2e9e52} h2.o{background:#d79a00}
+ .q{border:.5mm solid #14142b;border-radius:2.6mm;margin-bottom:2.8mm;overflow:hidden;
+    page-break-inside:avoid}
+ .q .h{background:#14142b;color:#fff;padding:1.2mm 3.4mm;font-size:10.6pt;font-weight:bold;
+       display:flex;gap:2.8mm;align-items:center}
+ .q .h .n{background:#ffb74d;color:#14142b;border-radius:50%;width:6.2mm;height:6.2mm;
+          line-height:6.2mm;text-align:center;font-size:10.4pt;display:inline-block}
+ .q .c{padding:2.2mm 3.4mm}
+ .q .c p{margin:0 0 1.4mm}
+ .q .c p:last-child{margin-bottom:0}
+ .code{font-family:"Courier New",monospace;font-size:9.4pt;background:#12122a;color:#4fc3f7;
+       padding:2mm 3mm;border-radius:1.8mm;white-space:pre;line-height:1.34;margin:1.4mm 0}
+ .code i{color:#ffb74d;font-style:normal}
+ .demande{color:#6b2d8f;font-weight:bold}
+ .ctx{background:#f3f3f8;border-left:3mm solid #6b2d8f;border-radius:2mm;
+      padding:2.4mm 3.4mm;margin-bottom:2.8mm}
+ .row{display:flex;gap:3mm;margin-bottom:2.8mm}
+ .bareme{flex:1.05;border:.6mm solid #d79a00;border-radius:2.6mm;overflow:hidden;background:#fffaf0}
+ .bareme .t{background:#d79a00;color:#fff;font-weight:bold;padding:1.2mm 3mm;font-size:10pt}
+ .bareme table{width:100%;border-collapse:collapse;font-size:9.6pt}
+ .bareme td{padding:1.1mm 3mm;border-bottom:.2mm solid #e8d6a8}
+ .bareme tr:last-child td{border-bottom:0}
+ .bareme td.n{font-weight:bold;white-space:nowrap;width:40%}
+ .ecran{flex:1;border:.6mm solid #2fb765;border-radius:2.6mm;overflow:hidden}
+ .ecran .t{background:#2fb765;color:#fff;font-weight:bold;padding:1.2mm 3mm;font-size:10pt}
+ .ecran pre{margin:0;padding:2.2mm 3mm;font-family:"Courier New",monospace;font-size:8.4pt;
+            line-height:1.34;background:#f2faf5;white-space:pre}
+ .ecran b{color:#0c5c29}
+ .essais{border:.5mm solid #14142b;border-radius:2.6mm;overflow:hidden;margin-bottom:2.8mm}
+ .essais .t{background:#14142b;color:#fff;font-weight:bold;padding:1.2mm 3.4mm;font-size:10.4pt}
+ .essais table{width:100%;border-collapse:collapse;font-size:9.8pt}
+ .essais td,.essais th{padding:1.1mm 3.4mm;border-bottom:.2mm solid #ddd;text-align:left}
+ .essais tr:last-child td{border-bottom:0}
+ .essais th{background:#f3f3f8;font-size:9pt}
+ .essais td.n{font-family:"Courier New",monospace;font-weight:bold;width:14%;text-align:right}
+ .fin{background:#fffaf0;border:.6mm solid #d79a00;border-radius:2.6mm;padding:2.4mm 3.4mm;
+      font-size:10pt}
+ .fin b{color:#a65d00}
+ .methode{border:.6mm solid #6b2d8f;border-radius:2.6mm;overflow:hidden;margin-bottom:2.8mm}
+ .methode .t{background:#6b2d8f;color:#fff;font-weight:bold;padding:1.3mm 3.4mm;font-size:10.4pt}
+ .methode ol{margin:0;padding:2.2mm 3.4mm 2.2mm 9mm}
+ .methode li{margin-bottom:1.3mm}
+ .methode li:last-child{margin-bottom:0}
+
+ body{font-size:9.9pt}
+ .row > div{min-width:0}
+ .bareme table{table-layout:fixed} .bareme td.n{width:44%}
+ .methode ol{padding:1.9mm 3.4mm 1.9mm 8.4mm} .methode li{margin-bottom:1.1mm}
+ .essais table{font-size:9.3pt} .essais td,.essais th{padding:.95mm 3.4mm}
+ .bareme table{font-size:9.2pt} .bareme td{padding:.95mm 3mm}
+ .ctx{padding:2.1mm 3.4mm;margin-bottom:2.5mm}
+</style></head><body>
+
+<div class="band">
+  <h1>&#127777;&#65039; LE CLIMATISEUR</h1>
+  <div class="s">Comme l'ascenseur : <b>personne ne te dit quoi taper</b>. On te dit seulement ce
+    que le programme doit faire, et c'est à toi de trouver comment.
+    <b>L'algorithme d'abord</b> — avec la méthode qu'on a mise au tableau.</div>
+</div>
+
+<div class="methode"><div class="t">&#9997; LA MÉTHODE — les quatre questions, avant la première ligne de code</div>
+<ol>
+  <li><b>De quoi mon programme doit-il se souvenir ?</b> Une boîte par chose, nommée tout de suite.</li>
+  <li><b>Lesquelles existent déjà au départ, et laquelle vient de la question ?</b> Celles du départ
+      s'écrivent <b>avant</b> le premier <span class="mono">input</span>.</li>
+  <li><b>Combien de chemins ?</b> Un par cas, en français :
+      <span class="mono">SI… SINON SI… SINON</span>, du plus précis au plus large.</li>
+  <li><b>Dans chaque chemin, quelle boîte change ?</b> Et surtout :
+      <b>dans quels chemins est-ce qu'elle ne change pas ?</b></li>
+</ol></div>
+
+<div class="ctx">Le climatiseur de la salle est réglé sur une température. Tu demandes celle que
+tu veux, et le programme annonce <b>ce qu'il fait</b>, puis la nouvelle température.
+<b>Au départ :</b> la salle est à <b>25 degrés</b>, et la télécommande a encore <b>3 réglages</b>
+avant de s'éteindre.</div>
+
+<div class="row">
+  <div class="bareme"><div class="t">&#10052;&#65039; CE QUE LE PROGRAMME DOIT FAIRE</div>
+    <table>
+      <tr><td class="n">en dehors de 16 à 30</td><td>Ce reglage n'existe pas.<br>La clim va de 16 a 30 degres.</td></tr>
+      <tr><td class="n">déjà cette température</td><td>On y est deja.</td></tr>
+      <tr><td class="n">plus froid</td><td>On refroidit de <b>N</b> degres.</td></tr>
+      <tr><td class="n">plus chaud</td><td>On rechauffe de <b>N</b> degres.</td></tr>
+      <tr><td class="n">un réglage <b>réussi</b></td><td>coûte un essai sur les trois</td></tr>
+      <tr><td class="n">un réglage <b>refusé</b></td><td><b>ne coûte rien</b> — pas plus qu'une température déjà atteinte</td></tr>
+    </table></div>
+  <div class="ecran"><div class="t">&#9989; CE QUE ÇA DONNE À L'ÉCRAN</div>
+<pre>========================================
+     LE CLIMATISEUR DE LA SALLE
+========================================
+
+Temperature actuelle : 25 degres
+Il te reste 3 reglages.
+
+Quelle temperature veux-tu ? <b>18</b>
+
+On refroidit de 7 degres.
+
+Temperature : 18 degres
+Il te reste 2 reglages.
+========================================</pre></div>
+</div>
+
+<div class="essais"><div class="t">&#127919; LES SIX ESSAIS QUI DOIVENT TOMBER JUSTE</div>
+<table>
+  <tr><th style="width:14%">Je tape</th><th>Ce que le programme répond</th><th style="width:21%">Il reste</th></tr>
+  <tr><td class="n">18</td><td>On refroidit de 7 degres. &nbsp;&rarr;&nbsp; 18 degres</td><td>2 reglages</td></tr>
+  <tr><td class="n">28</td><td>On rechauffe de 3 degres. &nbsp;&rarr;&nbsp; 28 degres</td><td>2 reglages</td></tr>
+  <tr><td class="n">25</td><td>On y est deja. &nbsp;&rarr;&nbsp; 25 degres</td><td><b>3 reglages</b></td></tr>
+  <tr><td class="n">50</td><td>Ce reglage n'existe pas. &nbsp;&rarr;&nbsp; 25 degres</td><td><b>3 reglages</b></td></tr>
+  <tr><td class="n">15</td><td>Ce reglage n'existe pas. &nbsp;&rarr;&nbsp; 25 degres</td><td>3 reglages</td></tr>
+  <tr><td class="n">16</td><td>On refroidit de 9 degres. &nbsp;&rarr;&nbsp; 16 degres</td><td>2 reglages</td></tr>
+</table></div>
+
+<div class="saut"></div>
+
+<div class="fin" style="font-size:9.2pt;padding:2mm 3mm">
+<b>Deux de ces six essais piègent presque tout le monde</b> — à toi de voir lesquels, et pourquoi.
+L'algorithme s'écrit <b>dans ton cahier</b> ou <b>dans Thonny en commentaires</b>, le code dessous.
+Quand les six essais tombent juste, <b>envoie une photo de ton écran</b>.
+</div>
+
+<h2 class="o">&#11088; LA QUESTION BONUS — et si on utilisait <span style="font-family:'Courier New',monospace">while</span> ?</h2>
+
+<div class="ctx" style="border-color:#d79a00">Ton programme ne fait <b>qu'un seul</b> réglage, et
+pourtant la télécommande en a trois. Avec la boucle vue en classe, on pourrait les enchaîner tous
+les trois sans recopier une seule ligne.<br>
+<b>Tu n'as pas à écrire le programme entier.</b> Réponds aux quatre questions ci-dessous, dans ton
+cahier ou en commentaires.</div>
+
+<div class="q"><div class="h"><span class="n">1</span> La condition</div>
+<div class="c"><p><span class="demande">Écris la ligne du <span class="mono">while</span>.</span>
+Quelle boîte faut-il regarder, et jusqu'à quelle valeur ?</p></div></div>
+
+<div class="q"><div class="h"><span class="n">2</span> Dedans ou dehors ?</div>
+<div class="c">
+<p><span class="demande">Fais deux listes.</span> Ce qui doit se retrouver <b>DANS</b> la boucle
+(donc décalé de 4 espaces), et ce qui reste <b>DEHORS</b>, collé à gauche.</p>
+<p>Pense bien aux <b>deux boîtes du départ</b> : que se passerait-il si elles étaient
+<b>dans</b> la boucle ?</p></div></div>
+
+<div class="q"><div class="h"><span class="n">3</span> Ce qui fait avancer</div>
+<div class="c"><p><span class="demande">Quelle ligne fait avancer la boucle vers sa fin ?</span>
+Sans elle, le programme ne s'arrête <b>jamais</b> — et il faut <b>Ctrl + C</b> pour le tuer.</p></div></div>
+
+<div class="q" style="border-color:#d79a00"><div class="h" style="background:#d79a00">
+<span class="n" style="background:#fff">&#11088;</span> Et la plus difficile des quatre</div>
+<div class="c">
+<p>Rappelle-toi la règle : <b>un réglage refusé ne coûte rien.</b></p>
+<p><span class="demande">Alors que se passe-t-il si quelqu'un tape 50, puis 50, puis encore
+50 ?</span> Le programme s'arrête-t-il un jour ? Et si non — <b>est-ce que c'est un bug, ou
+est-ce que c'est exactement ce qu'on veut ?</b></p>
+<p>Il n'y a pas une seule bonne réponse à cette dernière question. <b>Ce qu'on attend, c'est que
+tu saches dire pourquoi.</b></p></div></div>
+
+</body></html>

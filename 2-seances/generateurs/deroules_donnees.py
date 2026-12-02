@@ -487,9 +487,9 @@ SEANCES = [
  "Il a en outre rédigé au moins un algorithme en français avant de programmer."},
 
 # =====================================================================
-{"num": 12, "dossier": "S12-le-jeu-dit-pourquoi",
+{"num": 13, "dossier": "S13-le-jeu-dit-pourquoi",
  "titre": "Le jeu dit enfin pourquoi",
- "date": "samedi 28 novembre 2026",
+ "date": "samedi 5 décembre 2026",
  "objet_court":
  "La séance précédente a introduit le moyen d'enchaîner plusieurs conditions, mais elle n'a pas "
  "pu aller jusqu'à la mise en pratique sur machine. Celle-ci la reprend et la mène à son terme : "

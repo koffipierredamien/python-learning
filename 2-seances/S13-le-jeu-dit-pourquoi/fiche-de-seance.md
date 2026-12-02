@@ -1,10 +1,17 @@
-# Séance 12 — « Le jeu dit enfin pourquoi »
+# Séance 13 — « Le jeu dit enfin pourquoi »
 
 > **Le cours est un quiz.** On projette une question, ils lèvent une carte, puis ils tapent.
 > La notion arrive au moment où ils ont constaté eux-mêmes qu'elle leur manque.
 
 > 🔴 **LA SEULE CHOSE À NE PAS OUBLIER : une feuille de papier et un stylo sur chaque poste.**
-> C'est ce qui a interrompu la séance précédente. Vérifiez poste par poste, avant qu'ils entrent.
+> C'est ce qui a interrompu la séance 11. Vérifiez poste par poste, avant qu'ils entrent.
+
+> ⚠️ **Cette fiche a été écrite pour le 28 novembre, et ce samedi-là a servi à autre chose :**
+> la classe est revenue sur [l'ascenseur](../S12-l-ascenseur/fiche-de-seance.md), et **`while` y a
+> été introduit**. La séance ci-dessous n'a donc **rien perdu** — la brique du jeu n'est toujours
+> pas posée — mais deux choses ont changé : les élèves **connaissent la boucle** (voir le § 11), et
+> ils ont **pratiqué la cascade ailleurs qu'en classe**, sur Le Climatiseur. La manche 1 s'en
+> trouve plus facile : **ne la rallongez pas pour autant.**
 
 ---
 
@@ -12,9 +19,9 @@
 
 | | |
 |---|---|
-| **Numéro** | 12 / 22 |
-| **Date** | samedi 28 novembre 2026 · **12 h - 14 h** |
-| **Notion** | **Aucune nouvelle.** On pratique `elif` et **l'ordre des conditions**, vus la fois d'avant |
+| **Numéro** | 13 / 22 |
+| **Date** | samedi 5 décembre 2026 · **12 h - 14 h** |
+| **Notion** | **Aucune nouvelle.** On pratique `elif` et **l'ordre des conditions** |
 | **Brique projet** | Le jeu ne dit plus « la case n'existe pas **ou** elle est déjà prise » : **il dit laquelle des deux** |
 | **Point de départ** | [`code/depart_eleves.py`](code/depart_eleves.py) — leur jeu, inchangé depuis la séance 9 |
 | **Livrable** | Un jeu qui donne **trois réponses distinctes** à un coup |
@@ -26,9 +33,10 @@
 3. **Chacun sait qu'un mauvais ordre ne provoque aucune erreur rouge** — et sait quels cas essayer
    pour le débusquer.
 
-> **Pourquoi cette séance :** la séance 11 a donné la notion, pas la pratique. Elle s'est arrêtée
-> à la diapo de l'algorithme, faute de papier. **Rien de neuf aujourd'hui** : on finit ce qui a été
-> commencé, et on le met dans le jeu. Une notion qu'on n'a pas tapée de ses mains n'est pas acquise.
+> **Pourquoi cette séance :** la séance 11 a donné `elif` sans la pratique, et la 12 est partie sur
+> l'ascenseur. **La brique du jeu n'a donc jamais été posée** : le jeu continue de dire « l'une ou
+> l'autre ». **Rien de neuf aujourd'hui** : on finit ce qui a été commencé, et on le met dans le jeu.
+> Une notion qu'on n'a pas tapée de ses mains n'est pas acquise.
 
 ---
 
@@ -212,21 +220,26 @@ Le corrigé des deux : [`a-envoyer/correction-le-bulletin.pdf`](a-envoyer/correc
 
 ## 10. Après la séance
 
-1. **Classeur** : présence `S12`, production dans `Suivi`.
+1. **Classeur** : présence `S13`, production dans `Suivi`.
 2. **Journal** : **combien ont écrit leur algorithme sans qu'on le leur redemande ?**
    C'est l'indicateur de la séance, plus que la cascade elle-même.
 3. **À envoyer le soir** : les deux images de
    [`exercice-le-bulletin`](a-envoyer/exercice-le-bulletin-1.png), pour ceux qui finissent à la
    maison. **Le corrigé ne part pas** : il reste pour l'enseignant et les parents.
-4. **Le déroulé à transmettre** : [`a-envoyer/deroule-seance-12.pdf`](a-envoyer/deroule-seance-12.pdf) —
+4. **Le déroulé à transmettre** : [`a-envoyer/deroule-seance-13.pdf`](a-envoyer/deroule-seance-13.pdf) —
    pour Pasteur Eli, une page, sans code ni jargon.
 
 ---
 
-## 11. Ce que la séance 12 laisse pour la suite
+## 11. Ce que la séance 13 laisse pour la suite
 
 | | |
 |---|---|
-| **Ce qui est acquis** | la liste et l'indice · `if` / `elif` / `else` · `and` / `or` · **l'ordre des conditions, pratiqué** · **l'algorithme avant le code** |
-| **Ce qui manque encore** | **la répétition.** Leur jeu ne joue toujours qu'**un seul coup** |
-| **La suite naturelle** | la boucle `while`, le jour où recopier le bloc du tour neuf fois sera devenu insupportable. **La clôture plante cette graine : laissez la dernière diapo à l'écran pendant qu'ils rangent.** |
+| **Ce qui est acquis** | la liste et l'indice · `if` / `elif` / `else` · `and` / `or` · **l'ordre des conditions, pratiqué** · **l'algorithme avant le code** · **`while` et `!=`**, vus sur l'ascenseur |
+| **Ce qui manque encore** | **la boucle dans LEUR JEU.** Ils savent répéter — mais le jeu ne joue toujours qu'**un seul coup** |
+| **La suite naturelle** | porter le `while` de l'ascenseur dans le jeu. **Ils ont déjà l'outil : il ne reste qu'à le mettre au bon endroit, et à décider ce qui est dedans et ce qui est dehors.** |
+
+> ⚠️ **La clôture du diaporama demande « et si on voulait jouer les NEUF coups ? ».**
+> Depuis l'ascenseur, **ils connaissent la réponse** : `while`. Ne la présentez donc plus comme une
+> énigme, mais comme un rendez-vous : *« vous savez déjà faire ça — samedi prochain, on le met
+> ici »*. C'est plus fort, et c'est vrai.

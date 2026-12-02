@@ -3,7 +3,7 @@
 > **Ce document dit la vérité du terrain, pas le programme rêvé.** Il est refait à chaque fois que
 > la réalité s'écarte du plan — c'est-à-dire souvent, et c'est normal.
 >
-> **Dernière mise à jour : jeudi 26 novembre 2026.**
+> **Dernière mise à jour : mercredi 2 décembre 2026.**
 
 ---
 
@@ -22,14 +22,16 @@
 | **[S09](S09-et-ou/fiche-de-seance.md)** | 7 nov | `and` / `or`, la condition unique | ✅ |
 | **[S10](S10-revision-generale/revision-generale.md)** | 14 nov | **Révision générale** — *non terminée : deux manches sur cinq n'ont pas été faites* | ⚠️ partiel |
 | **[S11](S11-les-trois-chemins/fiche-de-seance.md)** | 21 nov | **`elif`** — *arrêtée à la page de l'algorithme : les apprenants n'avaient ni papier ni stylo* | ⚠️ partiel |
-| **[S12](S12-le-jeu-dit-pourquoi/fiche-de-seance.md)** | **28 nov** | **La cascade pratiquée**, et la brique : le jeu dit **laquelle** des deux raisons | 🔜 **prête** |
+| **[S12](S12-l-ascenseur/fiche-de-seance.md)** | 28 nov | **L'ascenseur repris avec toute la classe** — l'algorithme écrit **en nommant ses variables**, et **`while` introduit dans la foulée** | ✅ |
+| **[S13](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)** | **5 déc** | La cascade dans **leur jeu** : il dira enfin **laquelle** des deux raisons | 🔜 **prête** |
 
-### Ce que la classe sait faire, au 25 novembre
+### Ce que la classe sait faire, au 2 décembre
 
 `print` · les variables · `input` · le `+` qui colle · **`int()` et `str()`** · le compteur ·
 les opérateurs `>` `<` `>=` `<=` `==` `!=` · **`if` / `else`** · **le `if` dans le `if`** ·
 **`and` et `or`** · **la liste et l'indice `case - 1`** · lire un message rouge ·
-**`elif` et la règle du premier vrai** — *vus, mais pas encore pratiqués au clavier*.
+**`elif` et la règle du premier vrai** · **`while` et `!=`** ·
+**écrire un algorithme en nommant ses variables** — *la vraie acquisition du 28 novembre.*
 
 **Leur jeu :** il accueille les deux joueurs, affiche un plateau qui se souvient des coups, refuse
 une case qui n'existe pas et une case déjà prise — mais sans dire laquelle des deux.
@@ -38,9 +40,9 @@ une case qui n'existe pas et une case déjà prise — mais sans dire laquelle d
 
 | | |
 |---|---|
-| **Écrire une cascade au clavier** | la notion est vue, l'atelier n'a pas eu lieu |
-| **La répétition (`while`)** | **pas commencée.** Elle n'arrivera que le jour où recopier sera devenu insupportable |
-| **Détecter le gagnant** | elle suppose la répétition |
+| **La cascade dans LEUR JEU** | l'atelier n'a toujours pas eu lieu : c'est la séance 13 |
+| **La boucle dans LEUR JEU** | `while` est connu — sur l'ascenseur. Le jeu, lui, ne joue qu'**un seul coup** |
+| **Détecter le gagnant** | elle suppose la boucle dans le jeu |
 | **Les fonctions, le graphique** | plus tard |
 
 ---
@@ -59,28 +61,34 @@ actif** : elles annonçaient des dates fausses et un ordre qui ne tient plus.
 > secondes le jour où elle reprendra sa place. Voir
 > [`generateurs/LISEZ-MOI.md`](generateurs/LISEZ-MOI.md).
 
+> **Et le 28 novembre, l'écart s'est reproduit — en mieux.** La séance préparée n'a pas été jouée :
+> la classe est revenue sur l'ascenseur, et `while` y est arrivé **parce que recopier trois fois le
+> même bloc était devenu absurde**. C'est exactement la règle n°4 d'en bas, appliquée sans l'avoir
+> cherché. La séance préparée **n'a rien perdu** : elle est simplement devenue la 13.
+
 **La règle qu'on se donne désormais : on prépare la séance suivante, pas le trimestre.**
 Le parcours d'ensemble reste celui du [README](../README.md) ; le calendrier, lui, se décide
 chaque semaine, sur ce qui a été réellement compris.
 
 ---
 
-## 3. La prochaine séance — [S12, « Le jeu dit enfin pourquoi »](S12-le-jeu-dit-pourquoi/fiche-de-seance.md)
+## 3. La prochaine séance — [S13, « Le jeu dit enfin pourquoi »](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)
 
 ### ⚠️ D'où elle part
 
-La séance 11 s'est arrêtée **à la diapo qui demande d'écrire l'algorithme** : les apprenants
-n'avaient **ni papier ni stylo**.
+**La brique du jeu n'a jamais été posée.** La séance 11 a donné `elif` sans la pratique ; la 12 est
+partie sur l'ascenseur. Le jeu continue donc de dire « la case n'existe pas **ou** elle est déjà
+prise », sans dire laquelle.
 
-| Ce qui a été fait le 21 | Ce que la séance 12 reprend |
+| Ce qui est déjà acquis | Ce que la séance 13 ajoute |
 |---|---|
-| Le quiz de révision — 7 cartes | **Écrire une cascade soi-même**, algorithme d'abord |
-| Le constat : le jeu dit quelque chose de faux | **La mettre dans le jeu** — la brique, jamais posée |
-| `elif`, et l'atelier « deux `if`, ou un `elif` ? » | L'exercice **Le Bulletin** |
-| Le piège de `note = 18`, et l'ordre des conditions | ⭐ **Le Prix du Ticket** |
+| `elif`, la règle du premier vrai, l'ordre des conditions | **La cascade dans LEUR JEU** — la brique, enfin posée |
+| La cascade pratiquée sur l'ascenseur, et à la maison sur Le Climatiseur | L'exercice **Le Bulletin** |
+| `while`, sur l'ascenseur | ⭐ **Le Prix du Ticket** |
 
-**La notion est passée ; la pratique au clavier, non.** La séance 12 **n'apporte rien de neuf** :
-elle finit ce qui a été commencé, en partant du travail fait à la maison.
+**Elle n'apporte rien de neuf**, et c'est voulu : elle finit ce qui traîne depuis trois semaines.
+Les élèves arrivant avec la cascade déjà pratiquée, **la manche 1 ira plus vite** — ne la
+rallongez pas pour autant, gardez le temps gagné pour la manche 4.
 
 ### Son programme
 
@@ -98,12 +106,12 @@ elle finit ce qui a été commencé, en partant du travail fait à la maison.
 
 | J'ai besoin de… | C'est ici |
 |---|---|
-| **Tout projeter** | [`a-projeter/cours-en-quiz.pptx`](S12-le-jeu-dit-pourquoi/a-projeter/cours-en-quiz.pptx) — **38 diapos**, de la prière à la clôture |
-| Animer | [📖 la fiche de séance](S12-le-jeu-dit-pourquoi/fiche-de-seance.md) |
-| Les corrigés | [La Médaille](S12-le-jeu-dit-pourquoi/code/corrige-la-medaille.py) · [Le Bulletin](S12-le-jeu-dit-pourquoi/code/corrige-exercice.py) · [⭐ Le Prix du Ticket](S12-le-jeu-dit-pourquoi/code/corrige-exercice-etoile.py) |
-| Imprimer | 🖨️ [la liste du jour](S12-le-jeu-dit-pourquoi/a-imprimer/quantites-et-formats.md) · [l'aide-mémoire](S12-le-jeu-dit-pourquoi/a-imprimer/1-aide-memoire.pdf) · [la feuille d'exercice](S12-le-jeu-dit-pourquoi/a-envoyer/exercice-le-bulletin.pdf) |
-| Préparer les postes | [`code/depart_eleves.py`](S12-le-jeu-dit-pourquoi/code/depart_eleves.py) · le Filet : [`code_officiel_fin_de_seance.py`](S12-le-jeu-dit-pourquoi/code/code_officiel_fin_de_seance.py) |
-| Transmettre à Pasteur Eli | [📋 le déroulé](S12-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-12.pdf) · [version Word](S12-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-12.docx) |
+| **Tout projeter** | [`a-projeter/cours-en-quiz.pptx`](S13-le-jeu-dit-pourquoi/a-projeter/cours-en-quiz.pptx) — **38 diapos**, de la prière à la clôture |
+| Animer | [📖 la fiche de séance](S13-le-jeu-dit-pourquoi/fiche-de-seance.md) |
+| Les corrigés | [La Médaille](S13-le-jeu-dit-pourquoi/code/corrige-la-medaille.py) · [Le Bulletin](S13-le-jeu-dit-pourquoi/code/corrige-exercice.py) · [⭐ Le Prix du Ticket](S13-le-jeu-dit-pourquoi/code/corrige-exercice-etoile.py) |
+| Imprimer | 🖨️ [la liste du jour](S13-le-jeu-dit-pourquoi/a-imprimer/quantites-et-formats.md) · [l'aide-mémoire](S13-le-jeu-dit-pourquoi/a-imprimer/1-aide-memoire.pdf) · [la feuille d'exercice](S13-le-jeu-dit-pourquoi/a-envoyer/exercice-le-bulletin.pdf) |
+| Préparer les postes | [`code/depart_eleves.py`](S13-le-jeu-dit-pourquoi/code/depart_eleves.py) · le Filet : [`code_officiel_fin_de_seance.py`](S13-le-jeu-dit-pourquoi/code/code_officiel_fin_de_seance.py) |
+| Transmettre à Pasteur Eli | [📋 le déroulé](S13-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-13.pdf) · [version Word](S13-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-13.docx) |
 
 ### 🔴 La seule chose à ne pas oublier
 
@@ -116,8 +124,8 @@ c'est une vraie méthode de programmeur.
 
 1. **Le clavier se refuse à qui n'a pas écrit son algorithme.** Trois minutes, et pour tout le
    monde — sans exception, sinon la règle ne vaut rien.
-2. **La manche 4.** C'est la brique, et c'est celle que la séance 11 n'a pas atteinte. Si le temps
-   manque, on sacrifie Le Bulletin, jamais la manche 4.
+2. **La manche 4.** C'est la brique, et elle attend depuis trois semaines. Si le temps manque, on
+   sacrifie Le Bulletin, jamais la manche 4.
 
 ### Pour les rapides, comme Sara
 
@@ -127,11 +135,23 @@ Trois niveaux, dans cet ordre : les ⭐ **à l'intérieur de chaque atelier** ·
 
 ---
 
-## 4. Le travail envoyé entre les deux séances
+## 4. Le travail envoyé entre les séances
 
-Deux documents, pour que la semaine ne soit pas perdue — le mode d'emploi et le message aux
-familles sont dans
-[**`travail-de-la-semaine.md`**](S11-les-trois-chemins/a-envoyer/travail-de-la-semaine.md).
+### Cette semaine — 🌡️ [**Le Climatiseur**](S12-l-ascenseur/a-envoyer/exercice-le-climatiseur.pdf)
+
+Même forme que l'ascenseur : **aucune consigne de code**, un comportement à obtenir, six essais à
+faire tomber juste — et **la méthode des quatre questions rappelée en haut de la feuille**, dans les
+termes du tableau. La page 2 est **la question bonus sur `while`**, en quatre temps.
+Mode d'emploi et message aux familles :
+[`travail-de-la-semaine.md`](S12-l-ascenseur/a-envoyer/travail-de-la-semaine.md) ·
+corrigé : [`correction-le-climatiseur.pdf`](S12-l-ascenseur/a-envoyer/correction-le-climatiseur.pdf),
+**qui ne part pas aux élèves**.
+
+> **Le piège principal est le même que celui de l'ascenseur et du jeu XO** : `reglage = reglage - 1`
+> collée à gauche fait payer un essai pour un réglage refusé. **Trois contextes, un seul et même
+> problème** — dites-le en classe, c'est ce qui fait tenir la notion.
+
+### La semaine d'avant
 
 | | Quoi | Pour qui |
 |---|---|---|
@@ -158,11 +178,12 @@ faites » :
 | ⌨️ **Le clavier** | On tape le code projeté, **on prédit** ce qu'il va faire, **et seulement après on lance** |
 | ⭐ **Plus loin** | Chaque atelier porte une ligne ⭐ pour ceux qui finissent avant les autres |
 | ✍️ **L'algorithme** | Au moins une fois par séance : en français, sur le cahier, **avant** le clavier |
+| 📦 **En variables** | *(depuis le 28 novembre)* Écrire un algorithme, c'est **nommer ses boîtes** : de quoi le programme doit-il se souvenir · lesquelles existent avant la question · combien de chemins · **et dans quels chemins ma boîte ne change-t-elle pas** |
 
 **La notion du jour arrive toujours après le constat de son absence**, jamais avant.
 
 Et **la fiche de séance continue d'exister** : c'est elle qui produit
-[le déroulé transmis à Pasteur Eli](S12-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-12.pdf),
+[le déroulé transmis à Pasteur Eli](S13-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-13.pdf),
 rédigé sans code ni jargon.
 
 ---

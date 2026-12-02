@@ -10,8 +10,8 @@ de la première ligne de code jusqu'à l'application graphique jouable.
 | **Format** | 2 h, chaque samedi de **12 h à 14 h** · 22 séances, ouvertes par un temps de prière |
 | **Encadrement** | 2 enseignants — **un par classe**, les deux classes en parallèle |
 | **Outils** | Python 3 · Thonny · Tkinter — gratuits, sans internet |
-| **Prochaine séance** | **Séance 12**, samedi 28 novembre 2026 — [tout est prêt](2-seances/S12-le-jeu-dit-pourquoi/fiche-de-seance.md) |
-| **Où nous en sommes** | onze séances · [la carte du terrain](2-seances/PLAN.md), refaite le 26 novembre |
+| **Prochaine séance** | **Séance 13**, samedi 5 décembre 2026 — [tout est prêt](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md) |
+| **Où nous en sommes** | douze séances · [la carte du terrain](2-seances/PLAN.md), refaite le 2 décembre |
 
 ---
 
@@ -27,15 +27,14 @@ de la première ligne de code jusqu'à l'application graphique jouable.
 
 ---
 
-## Samedi : la séance 12 — « Le jeu dit enfin pourquoi »
+## Samedi : la séance 13 — « Le jeu dit enfin pourquoi »
 
-👉 **[2-seances/S12-le-jeu-dit-pourquoi/](2-seances/S12-le-jeu-dit-pourquoi/fiche-de-seance.md)**
+👉 **[2-seances/S13-le-jeu-dit-pourquoi/](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md)**
 
-> **Aucune notion nouvelle — et c'est voulu.** La séance 11 a donné `elif` et la règle du premier
-> vrai, mais elle s'est arrêtée à la diapo de l'algorithme : les apprenants n'avaient ni papier ni
-> stylo. Celle-ci finit ce qui a été commencé, en partant du travail fait à la maison.
-> À la fin, le jeu ne dit plus « la case n'existe pas **ou** elle est déjà prise » :
-> **il dit laquelle des deux.**
+> **Aucune notion nouvelle — et c'est voulu.** `elif` et la règle du premier vrai sont acquis, et la
+> cascade a été pratiquée sur l'ascenseur puis à la maison. **Mais elle n'a jamais été posée dans
+> leur jeu** : il continue de dire « la case n'existe pas **ou** elle est déjà prise ». À la fin de
+> cette séance, **il dit laquelle des deux.**
 
 > 🔴 **La seule chose à ne pas oublier : une feuille de papier et un stylo sur chaque poste.**
 > C'est ce qui a coûté la séance précédente.
@@ -50,17 +49,18 @@ et pourquoi le dépôt a été réordonné. **On prépare désormais la séance 
 
 | J'ai besoin de… | C'est ici |
 |---|---|
-| **Tout projeter samedi** | 📺 [**Le cours en quiz**](2-seances/S12-le-jeu-dit-pourquoi/a-projeter/cours-en-quiz.pptx) — **38 diapos**, de la prière à la clôture |
-| Animer la séance | [📖 La fiche du jour](2-seances/S12-le-jeu-dit-pourquoi/fiche-de-seance.md) — minute par minute, avec ce qu'on dit |
-| Imprimer | 🖨️ [La liste du jour](2-seances/S12-le-jeu-dit-pourquoi/a-imprimer/quantites-et-formats.md) · [l'aide-mémoire 1 page](2-seances/S12-le-jeu-dit-pourquoi/a-imprimer/1-aide-memoire.pdf) |
-| Donner l'exercice | 📋 [**Le Bulletin**](2-seances/S12-le-jeu-dit-pourquoi/a-envoyer/exercice-le-bulletin.pdf), et ⭐ **Le Prix du Ticket** pour ceux qui vont vite — [corrigé des deux](2-seances/S12-le-jeu-dit-pourquoi/a-envoyer/correction-le-bulletin.pdf) |
-| Préparer les postes | [`code/depart_eleves.py`](2-seances/S12-le-jeu-dit-pourquoi/code/depart_eleves.py) · le Filet : [le code officiel](2-seances/S12-le-jeu-dit-pourquoi/code/code_officiel_fin_de_seance.py) |
+| **Tout projeter samedi** | 📺 [**Le cours en quiz**](2-seances/S13-le-jeu-dit-pourquoi/a-projeter/cours-en-quiz.pptx) — **38 diapos**, de la prière à la clôture |
+| **Écrire un algorithme avec eux** | 📦 [**La méthode du tableau**](2-seances/S12-l-ascenseur/fiche-de-seance.md) — nommer ses boîtes avant d'écrire une ligne. C'est la vraie acquisition du 28 novembre |
+| Animer la séance | [📖 La fiche du jour](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md) — minute par minute, avec ce qu'on dit |
+| Imprimer | 🖨️ [La liste du jour](2-seances/S13-le-jeu-dit-pourquoi/a-imprimer/quantites-et-formats.md) · [l'aide-mémoire 1 page](2-seances/S13-le-jeu-dit-pourquoi/a-imprimer/1-aide-memoire.pdf) |
+| Donner l'exercice | 📋 [**Le Bulletin**](2-seances/S13-le-jeu-dit-pourquoi/a-envoyer/exercice-le-bulletin.pdf), et ⭐ **Le Prix du Ticket** pour ceux qui vont vite — [corrigé des deux](2-seances/S13-le-jeu-dit-pourquoi/a-envoyer/correction-le-bulletin.pdf) |
+| Préparer les postes | [`code/depart_eleves.py`](2-seances/S13-le-jeu-dit-pourquoi/code/depart_eleves.py) · le Filet : [le code officiel](2-seances/S13-le-jeu-dit-pourquoi/code/code_officiel_fin_de_seance.py) |
 | Occuper un élève qui a fini avant les autres | 🧠 [**Les missions autonomes**](2-seances/missions-autonomes/LISEZ-MOI.md) — un cahier des charges, pas des étapes : il écrit l'algorithme, puis le code |
 | Faire réviser à la maison | 🧠 [**Le quiz de rappel**](2-seances/S11-les-trois-chemins/a-envoyer/travail-de-la-semaine.md) — 20 questions, corrigées automatiquement, de la première séance jusqu'à l'ordre des conditions |
-| Donner du travail entre deux séances | 🏅 [**La Médaille**](2-seances/S11-les-trois-chemins/a-envoyer/exercice-la-medaille.pdf) — trois questions de réflexion, puis un programme **sans aucune consigne de code** · [son corrigé](2-seances/S11-les-trois-chemins/a-envoyer/correction-la-medaille.pdf) |
+| Donner du travail entre deux séances | 🌡️ [**Le Climatiseur**](2-seances/S12-l-ascenseur/a-envoyer/exercice-le-climatiseur.pdf) — aucune consigne de code, et **une question bonus sur `while`** · [son corrigé](2-seances/S12-l-ascenseur/a-envoyer/correction-le-climatiseur.pdf) · avant lui : 🏅 [La Médaille](2-seances/S11-les-trois-chemins/a-envoyer/exercice-la-medaille.pdf) |
 | Afficher au mur | 📌 [**L'affiche du trimestre**](2-seances/a-afficher/LISEZ-MOI.md) — une case à cocher par samedi, et le message aux familles |
-| Envoyer au responsable | 📋 [Le déroulé de la séance](2-seances/S12-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-12.pdf) — une page, sans code ni jargon |
-| Revoir la séance dernière | 📄 [La séance 11](2-seances/S11-les-trois-chemins/fiche-de-seance.md) — où elle s'est arrêtée, et pourquoi |
+| Envoyer au responsable | 📋 [Le déroulé de la séance](2-seances/S13-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-13.pdf) — une page, sans code ni jargon |
+| Revoir la séance dernière | 📄 [La séance 12](2-seances/S12-l-ascenseur/fiche-de-seance.md) — l'ascenseur, la méthode des variables, et `while` |
 
 ---
 
@@ -91,7 +91,7 @@ et pourquoi le dépôt a été réordonné. **On prépare désormais la séance 
 | 0. Décollage | 1–2 | L'écran d'accueil, et le jeu demande ton nom | théorie de base · l'algorithme · `print()` · la variable · `input()` |
 | 1. Parler au joueur | 3–5 | Le jeu parle aux deux joueurs, compte, et décide | variables, `input()`, `int()`, le compteur, les opérateurs, `if` / `else` |
 | 2. Le plateau vit | 6–8 | Le symbole reste, et une case prise est refusée | **listes**, indices, `if` imbriqué, **TP n°2** |
-| 3. Les règles du jeu | 9–… | Un refus qui dit pourquoi, neuf tours tout seuls, un vainqueur, un tournoi | **`and` / `or`**, **`elif`**, **`while`**, les 8 lignes gagnantes, **TP n°3** |
+| 3. Les règles du jeu | 9–… | Un refus qui dit pourquoi, neuf tours tout seuls, un vainqueur, un tournoi | **`and` / `or`**, **`elif`**, **`while`** *(vu sur l'ascenseur)*, les 8 lignes gagnantes, **TP n°3** |
 | 4. L'interface graphique | 13–18 | Fenêtre, grille cliquable, design | Tkinter, événements |
 | 5. Finition & intelligence | 19–22 | Score, sons, **IA**, distribution | organisation du code, algorithmes |
 
@@ -130,8 +130,11 @@ le concours de design · la Nuit du bug · le **tournoi XO et la démo aux famil
       - [x] l'exercice **Le Bulletin** + l'exercice ⭐ **Le Prix du Ticket** : A4, PDF, images, les deux corrigés
       - [x] le déroulé pour le responsable (Word et PDF)
       - [x] le **quiz de rappel** (20 questions) et l'exercice **La Médaille**, envoyés entre les deux séances
-- [x] **Séance 12 — samedi 28 novembre : prête** — [la fiche](2-seances/S12-le-jeu-dit-pourquoi/fiche-de-seance.md)
-      - [x] **le cours en quiz** : 38 diapos, 4 manches, 2 ateliers au clavier, bâtie sur le travail de la maison
+- [x] **Séance 12 — faite** : l'ascenseur repris avec toute la classe, **l'algorithme en variables**, et **`while` introduit** — [le compte rendu](2-seances/S12-l-ascenseur/fiche-de-seance.md)
+      - [x] le code de la classe transcrit et exécuté, avec les deux points à reprendre
+      - [x] l'exercice **Le Climatiseur** et son corrigé, envoyés derrière
+- [x] **Séance 13 — samedi 5 décembre : prête** — [la fiche](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md)
+      - [x] **le cours en quiz** : 38 diapos, 4 manches, 2 ateliers au clavier
       - [x] aide-mémoire, liste d'impression, les cinq corrigés exécutés, et le déroulé pour le responsable
 - [x] 1 mission autonome (l'algorithme d'abord, le code ensuite) pour les élèves en avance
 - [x] L'affiche du trimestre, le classeur, le dictionnaire des erreurs, les grades et le Mur de Mission

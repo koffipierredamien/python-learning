@@ -347,8 +347,8 @@ dans ton cahier, <b>une ligne de français par chemin</b> — <b>SI</b> l'âge &
 #  La seance 12 poursuit la meme notion : c'est le MEME aide-memoire,
 #  a sa date. On ne duplique pas le contenu, on le reutilise.
 _onze = [x for x in SEANCES if x["num"] == 11][0]
-SEANCES.append(dict(_onze, dossier="S12-le-jeu-dit-pourquoi", num=12,
-                    date="samedi 28 novembre 2026"))
+SEANCES.append(dict(_onze, dossier="S13-le-jeu-dit-pourquoi", num=13,
+                    date="samedi 5 decembre 2026"))
 
 for s in SEANCES:
     acquis = ACQUIS_BASE + s["nouveau"]
