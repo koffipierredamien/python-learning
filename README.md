@@ -57,6 +57,7 @@ et pourquoi le dépôt a été réordonné. **On prépare désormais la séance 
 | Préparer les postes | [`code/depart_eleves.py`](2-seances/S13-le-jeu-dit-pourquoi/code/depart_eleves.py) · le Filet : [le code officiel](2-seances/S13-le-jeu-dit-pourquoi/code/code_officiel_fin_de_seance.py) |
 | Occuper un élève qui a fini avant les autres | 🧠 [**Les missions autonomes**](2-seances/missions-autonomes/LISEZ-MOI.md) — un cahier des charges, pas des étapes : il écrit l'algorithme, puis le code |
 | Faire réviser à la maison | 🧠 [**Le quiz de rappel**](2-seances/S11-les-trois-chemins/a-envoyer/travail-de-la-semaine.md) — 20 questions, corrigées automatiquement, de la première séance jusqu'à l'ordre des conditions |
+| **Tenir le lien pendant le congé de décembre** | 🎄 [**Le suivi du mois**](2-seances/suivi-de-decembre/LISEZ-MOI.md) — quatre envois prêts, quatre cartes mémo, et les messages aux familles déjà rédigés |
 | Donner du travail entre deux séances | 🌡️ [**Le Climatiseur**](2-seances/S12-l-ascenseur/a-envoyer/exercice-le-climatiseur.pdf) — aucune consigne de code, et **une question bonus sur `while`** · [son corrigé](2-seances/S12-l-ascenseur/a-envoyer/correction-le-climatiseur.pdf) · avant lui : 🏅 [La Médaille](2-seances/S11-les-trois-chemins/a-envoyer/exercice-la-medaille.pdf) |
 | Afficher au mur | 📌 [**L'affiche du trimestre**](2-seances/a-afficher/LISEZ-MOI.md) — une case à cocher par samedi, et le message aux familles |
 | Envoyer au responsable | 📋 [Le déroulé de la séance](2-seances/S13-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-13.pdf) — une page, sans code ni jargon |
@@ -139,4 +140,9 @@ le concours de design · la Nuit du bug · le **tournoi XO et la démo aux famil
 - [x] 1 mission autonome (l'algorithme d'abord, le code ensuite) pour les élèves en avance
 - [x] L'affiche du trimestre, le classeur, le dictionnaire des erreurs, les grades et le Mur de Mission
 - [x] **Les générateurs** : diaporamas, quiz, fiches, déroulés, aide-mémoires, exercices — [mode d'emploi](2-seances/generateurs/LISEZ-MOI.md)
-- [ ] La suite : la boucle `while`, le gagnant, le tournoi, puis l'interface graphique — **chacune préparée la semaine où elle arrive**
+- [x] **Le suivi du congé de décembre** — [le mode d'emploi](2-seances/suivi-de-decembre/LISEZ-MOI.md)
+      - [x] **4 cartes mémo** à garder : texte ou nombre · la cascade · la liste et l'indice · la boucle
+      - [x] un **questionnaire de 20 questions**, le premier qui contient la boucle, corrigé automatiquement
+      - [x] l'exercice **La Tirelire**, le **Défi express** (5 programmes, 10 min) et le **projet des vacances**
+      - [x] les **quatre messages aux familles**, prêts à coller
+- [ ] La suite : le gagnant, le tournoi, puis l'interface graphique — **chacune préparée la semaine où elle arrive**

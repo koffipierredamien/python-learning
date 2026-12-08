@@ -11,7 +11,7 @@ BASE_CIBLE = [1, 3, 2, 4, 1, 2, 4, 3, 1, 4, 2, 3, 1, 4, 2]   # jamais deux fois 
 # positions change, pour qu'aucun eleve ne puisse la repérer d'un quiz au suivant.
 PERMUTATIONS = {5: [1, 2, 3, 4], 6: [2, 1, 4, 3], 7: [3, 4, 1, 2],
                 8: [4, 3, 2, 1], 9: [2, 3, 4, 1], 10: [4, 1, 2, 3],
-                11: [3, 1, 4, 2], 12: [1, 4, 3, 2]}
+                11: [3, 1, 4, 2], 12: [1, 4, 3, 2], 13: [2, 4, 1, 3]}
 
 def cible(num, n=15):
     """Les positions ou tombera la bonne reponse : jamais deux fois de suite
@@ -139,7 +139,9 @@ def bloc_questions(qs, num):
 
 
 def ecrire(num, dossier, titre, sujet, intro, rappels, sections, qs,
-           fichier="quiz-semaine.gs", remplacements=None):
+           fichier="quiz-semaine.gs", remplacements=None, sous_dossier="a-envoyer"):
+    #  sous_dossier : "a-envoyer" pour une seance ; "" pour un dossier
+    #  qui n'est pas une seance (le suivi de decembre, par exemple).
     src = GABARIT.format(
         num=num, n=len(qs), sujet=sujet, titre=js(titre), intro=js(intro),
         rappels=js("\n".join("    " + r for r in rappels)),
@@ -153,7 +155,7 @@ def ecrire(num, dossier, titre, sujet, intro, rappels, sections, qs,
     for vieux, neuf in (remplacements or []):
         assert vieux in src, vieux[:50]
         src = src.replace(vieux, neuf, 1)
-    chemin = os.path.join(BASE, dossier, "a-envoyer", fichier)
+    chemin = os.path.join(BASE, dossier, sous_dossier, fichier)
     io.open(chemin, "w", encoding="utf-8").write(src)
     # on rejoue contre le faux FormApp
     tmp = "/tmp/quiz_check.js"

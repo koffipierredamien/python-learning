@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Carte mémo 1</title>
+<style>
+ html,*{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-sizing:border-box}
+ @page{size:A4 portrait;margin:0}
+ body{margin:0;padding:9mm 10mm;font-family:"Trebuchet MS",Verdana,sans-serif;
+      font-size:13pt;color:#14142b;background:#fff;line-height:1.42}
+ .mono{font-family:"Courier New",monospace;font-weight:bold;background:#f0f0f6;
+       padding:.4mm 1.4mm;border-radius:1mm}
+ .band{color:#fff;border-radius:4mm;padding:5mm 7mm;margin-bottom:5mm}
+ .band .n{font-size:11pt;letter-spacing:2.4pt;font-weight:bold;opacity:.75}
+ .band h1{font-size:30pt;margin:1.5mm 0 0;line-height:1.1}
+ .regle{border-radius:3.4mm;padding:4.4mm 5.4mm;margin-bottom:5mm;font-size:15pt;
+        font-weight:bold;line-height:1.36;text-align:center}
+ .code{font-family:"Courier New",monospace;font-size:12.4pt;background:#12122a;color:#4fc3f7;
+       padding:4.4mm 5mm;border-radius:3mm;white-space:pre;line-height:1.46;margin-bottom:5mm}
+ .code i{color:#ffb74d;font-style:normal}
+ .code b{color:#9ccc65;font-weight:normal}
+ .bloc{border-radius:3.4mm;padding:4mm 5mm;margin-bottom:4.4mm;line-height:1.42}
+ .bloc .t{font-weight:bold;font-size:13.6pt;margin-bottom:1.8mm;display:block}
+ .piege{background:#fdeaea;border:.7mm solid #c0392b}
+ .piege .t{color:#c0392b}
+ .faire{background:#f2faf5;border:.7mm solid #2fb765}
+ .faire .t{color:#0c5c29}
+ .pied{text-align:center;font-size:11pt;color:#777;margin-top:6mm}
+</style></head><body>
+<div class="band" style="background:#1a6fb5">
+  <div class="n">CARTE MÉMO N° 1</div>
+  <h1>&#128221; TEXTE OU NOMBRE ?</h1>
+</div>
+<div class="regle" style="background:#e8f2fb;color:#1a6fb5"><span style='font-size:17pt'>input</span> rend <u>TOUJOURS</u> du texte.</div>
+<div class="code">age = input("Ton age ? ")   <i>le joueur tape 15</i>
+                           <i>age contient "15", du TEXTE</i>
+
+age = int(age)             <i>age contient 15, un NOMBRE</i>
+
+
+"2" + "3"   <b>-&gt;  "23"</b>   <i>le + COLLE deux textes</i>
+ 2  +  3    <b>-&gt;   5</b>     <i>le + ADDITIONNE deux nombres</i></div>
+<div class="bloc piege"><span class="t">&#9888;&#65039; LE PIÈGE</span><span class="mono">print("Tu as " + age)</span> plante si <span class="mono">age</span>
+       est un nombre.<br>Pour coller un nombre à du texte, il faut
+       <span class="mono">str(age)</span>.<br>
+       <b>int() pour calculer · str() pour afficher.</b></div>
+<div class="bloc faire"><span class="t">&#9989; À ESSAYER, MAINTENANT</span>Ouvre Thonny et tape ces deux lignes, l'une après l'autre :<br>
+       <span class="mono">print("2" + "3")</span> &nbsp;puis&nbsp;
+       <span class="mono">print(2 + 3)</span><br>
+       Deux réponses différentes, pour les mêmes chiffres.</div>
+<div class="pied">AcProKids Coding Camp &nbsp;·&nbsp; garde cette carte, tu en auras besoin</div>
+</body></html>

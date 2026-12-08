@@ -29,6 +29,8 @@ mieux changer une ligne et relancer que refaire la mise en page à la main.
 | `cours_en_quiz.js` + `donnees_cours_s13.js` | **le cours en quiz** de la séance 13 : 38 diapos — la reprise, bâtie sur le travail fait à la maison | `S13-le-jeu-dit-pourquoi/a-projeter/` |
 | `feuille_simple.py` | *(pas un générateur : le moteur commun)* HTML → PDF → images, et la feuille de style des documents **qui ne sont pas imprimés** | — |
 | `exercice_le_climatiseur.py` | l'exercice **Le Climatiseur** et son corrigé : aucune consigne de code, et la question bonus sur `while` | `S12-l-ascenseur · a-envoyer/` |
+| `suivi_decembre.py` | **tout le pack du congé de décembre** : les 4 cartes mémo, La Tirelire, le Défi express et le projet des vacances, avec leurs corrigés | `suivi-de-decembre/` |
+| `quiz_decembre.py` | le **questionnaire de décembre** (20 questions) : tout le parcours, **boucle comprise** | `suivi-de-decembre/semaine-1-quiz/` |
 
 > `S08` (le TP) a des documents écrits à la main, pas générés :
 > ses `.html` sont dans `a-imprimer/sources/`.
@@ -61,6 +63,8 @@ python3.13 -I quiz_revision.py    # la révision générale en formulaire
 python3.13 -I quiz_rappel_general.py   # le quiz de rappel (20 questions)
 python3.13 -I exercice_la_medaille.py    # La Médaille : enonce, corrige, PDF + images
 python3.13 -I exercice_le_climatiseur.py # Le Climatiseur : idem
+python3.13 -I suivi_decembre.py          # le pack de decembre : cartes, exercices, corriges
+python3.13 -I quiz_decembre.py           # le questionnaire de decembre
 python3.13 -I aide_memoires.py     # affiche le taux de remplissage de chaque page
 python3.13 -I build_exos.py        # exercices de maison : PDF + images
 python3.13 -I notices.py
@@ -102,6 +106,9 @@ n'est vide, et que **la bonne réponse ne tombe jamais deux fois de suite au mê
 Si une anomalie apparaît dans la sortie, **le quiz ne part pas**.
 
 **Et chaque corrigé en `.py` est exécuté**, sur tous ses chemins, avant d'être publié.
+
+`quiz_hebdo.ecrire` écrit dans `<dossier>/a-envoyer/`. Pour un dossier qui **n'est pas une
+séance** — le suivi de décembre — on lui passe `sous_dossier=""`.
 
 **Les six questions du quiz flash n'existent qu'à un seul endroit** :
 `donnees_quiz_rappel.js`. Le diaporama de la séance en reprend le résumé par

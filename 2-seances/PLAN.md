@@ -3,7 +3,7 @@
 > **Ce document dit la vérité du terrain, pas le programme rêvé.** Il est refait à chaque fois que
 > la réalité s'écarte du plan — c'est-à-dire souvent, et c'est normal.
 >
-> **Dernière mise à jour : mercredi 2 décembre 2026.**
+> **Dernière mise à jour : mardi 8 décembre 2026.**
 
 ---
 
@@ -23,7 +23,8 @@
 | **[S10](S10-revision-generale/revision-generale.md)** | 14 nov | **Révision générale** — *non terminée : deux manches sur cinq n'ont pas été faites* | ⚠️ partiel |
 | **[S11](S11-les-trois-chemins/fiche-de-seance.md)** | 21 nov | **`elif`** — *arrêtée à la page de l'algorithme : les apprenants n'avaient ni papier ni stylo* | ⚠️ partiel |
 | **[S12](S12-l-ascenseur/fiche-de-seance.md)** | 28 nov | **L'ascenseur repris avec toute la classe** — l'algorithme écrit **en nommant ses variables**, et **`while` introduit dans la foulée** | ✅ |
-| **[S13](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)** | **5 déc** | La cascade dans **leur jeu** : il dira enfin **laquelle** des deux raisons | 🔜 **prête** |
+| **[S13](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)** | 5 déc | La cascade dans **leur jeu** : il dira enfin **laquelle** des deux raisons | 🔜 **prête** |
+| 🎄 | **décembre** | **Congé.** Les séances s'arrêtent, [le suivi continue](suivi-de-decembre/LISEZ-MOI.md) — quatre envois, un par semaine | ✅ **prêt** |
 
 ### Ce que la classe sait faire, au 2 décembre
 
@@ -72,7 +73,11 @@ chaque semaine, sur ce qui a été réellement compris.
 
 ---
 
-## 3. La prochaine séance — [S13, « Le jeu dit enfin pourquoi »](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)
+## 3. La séance 13 — [« Le jeu dit enfin pourquoi »](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)
+
+> ℹ️ **Si elle n'a pas pu être jouée avant le congé, elle attend telle quelle** : rien n'y
+> périme, puisqu'elle n'apporte aucune notion nouvelle. C'est la première séance au retour.
+> Dans ce cas, changez seulement la date de la fiche et du déroulé.
 
 ### ⚠️ D'où elle part
 
@@ -135,7 +140,29 @@ Trois niveaux, dans cet ordre : les ⭐ **à l'intérieur de chaque atelier** ·
 
 ---
 
-## 4. Le travail envoyé entre les séances
+## 4. 🎄 Le congé de décembre
+
+**Les séances s'arrêtent, le suivi continue.** Quatre envois, un par semaine, prêts dans
+[**`suivi-de-decembre/`**](suivi-de-decembre/LISEZ-MOI.md) : à chaque fois **une carte mémo**
+(une image, une notion, à garder) et **une chose à faire**, en alternant téléphone et ordinateur
+pour que personne ne soit exclu deux semaines de suite.
+
+| Semaine | La carte | La chose à faire |
+|---|---|---|
+| 1 | Texte ou nombre ? | 🧠 le **questionnaire de décembre** — 20 questions, **le premier qui contient la boucle** |
+| 2 | La cascade | 💰 **La Tirelire** — un programme à écrire, aucune consigne de code |
+| 3 | La liste et l'indice | ⚡ **Le Défi express** — 5 programmes, « qu'est-ce qui s'affiche ? », 10 min |
+| 4 | La boucle | 🏆 **Le Quiz de ta famille** — le projet des vacances |
+
+**Rien de neuf n'y est enseigné.** Et les quatre messages aux familles sont déjà rédigés : il n'y
+a qu'à coller.
+
+> **La règle du mois :** à chaque enfant qui renvoie quelque chose, on répond **personnellement, le
+> jour même, en deux phrases**. C'est ça, le suivi — pas les documents.
+
+---
+
+## 5. Le travail envoyé entre les séances
 
 ### Cette semaine — 🌡️ [**Le Climatiseur**](S12-l-ascenseur/a-envoyer/exercice-le-climatiseur.pdf)
 
@@ -167,7 +194,7 @@ part pas aux élèves.**
 
 ---
 
-## 5. Le format des séances a changé
+## 6. Le format des séances a changé
 
 Depuis le 14 novembre, **le cours lui-même est un quiz**. On ne fait plus « je montre / vous
 faites » :
@@ -188,7 +215,7 @@ rédigé sans code ni jargon.
 
 ---
 
-## 6. Ce qui reste prêt et attend son tour
+## 7. Ce qui reste prêt et attend son tour
 
 | Ce qui existe déjà | Où |
 |---|---|
@@ -200,7 +227,7 @@ rédigé sans code ni jargon.
 
 ---
 
-## 7. Les règles qui ne changent pas
+## 8. Les règles qui ne changent pas
 
 1. **Le Filet** — à la fin de chaque séance, le code officiel est distribué à tout le monde, fini ou
    pas. Personne ne commence la séance suivante en retard.

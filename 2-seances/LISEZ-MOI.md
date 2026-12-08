@@ -35,6 +35,12 @@ Une séance = un dossier. Tout ce qui la concerne est dedans, et rien d'autre.
 > 17 octobre** et à laisser au mur jusqu'au 28 novembre : les sept samedis, une case à cocher
 > chaque semaine. Avec le message d'annonce aux familles.
 
+> 🎄 **[Le suivi du mois de décembre](suivi-de-decembre/LISEZ-MOI.md)** — pour le congé :
+> **quatre envois, un par semaine**, une carte mémo + une chose à faire à chaque fois, en
+> alternant téléphone et ordinateur. Les quatre messages aux familles sont déjà écrits.
+> **Rien de neuf n'y est enseigné** : on consolide jusqu'à la boucle, et on ne laisse pas le fil
+> se couper.
+
 > 🗺️ **[Le plan](PLAN.md)** — où nous en sommes vraiment, ce que la classe sait faire au jour
 > d'aujourd'hui, et ce qui est prêt pour samedi prochain. Il est refait à chaque fois que la réalité
 > s'écarte du programme. **C'est par là qu'il faut commencer.**

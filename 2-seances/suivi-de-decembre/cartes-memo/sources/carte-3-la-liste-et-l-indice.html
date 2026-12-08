@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Carte mémo 3</title>
+<style>
+ html,*{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-sizing:border-box}
+ @page{size:A4 portrait;margin:0}
+ body{margin:0;padding:9mm 10mm;font-family:"Trebuchet MS",Verdana,sans-serif;
+      font-size:13pt;color:#14142b;background:#fff;line-height:1.42}
+ .mono{font-family:"Courier New",monospace;font-weight:bold;background:#f0f0f6;
+       padding:.4mm 1.4mm;border-radius:1mm}
+ .band{color:#fff;border-radius:4mm;padding:5mm 7mm;margin-bottom:5mm}
+ .band .n{font-size:11pt;letter-spacing:2.4pt;font-weight:bold;opacity:.75}
+ .band h1{font-size:30pt;margin:1.5mm 0 0;line-height:1.1}
+ .regle{border-radius:3.4mm;padding:4.4mm 5.4mm;margin-bottom:5mm;font-size:15pt;
+        font-weight:bold;line-height:1.36;text-align:center}
+ .code{font-family:"Courier New",monospace;font-size:12.4pt;background:#12122a;color:#4fc3f7;
+       padding:4.4mm 5mm;border-radius:3mm;white-space:pre;line-height:1.46;margin-bottom:5mm}
+ .code i{color:#ffb74d;font-style:normal}
+ .code b{color:#9ccc65;font-weight:normal}
+ .bloc{border-radius:3.4mm;padding:4mm 5mm;margin-bottom:4.4mm;line-height:1.42}
+ .bloc .t{font-weight:bold;font-size:13.6pt;margin-bottom:1.8mm;display:block}
+ .piege{background:#fdeaea;border:.7mm solid #c0392b}
+ .piege .t{color:#c0392b}
+ .faire{background:#f2faf5;border:.7mm solid #2fb765}
+ .faire .t{color:#0c5c29}
+ .pied{text-align:center;font-size:11pt;color:#777;margin-top:6mm}
+</style></head><body>
+<div class="band" style="background:#0c7a5a">
+  <div class="n">CARTE MÉMO N° 3</div>
+  <h1>&#128230; LA LISTE ET L'INDICE</h1>
+</div>
+<div class="regle" style="background:#e8f6f1;color:#0c7a5a">Dans une liste, on compte à partir de <u>ZÉRO</u>.</div>
+<div class="code">plateau = ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+            <i>0    1    2    3    4    5    6    7    8</i>
+
+plateau[0]   <b>-&gt;  "1"</b>    <i>la PREMIERE case</i>
+plateau[8]   <b>-&gt;  "9"</b>    <i>la DERNIERE</i>
+
+
+<b>plateau[case - 1]</b>        <i>la case que le joueur annonce</i></div>
+<div class="bloc piege"><span class="t">&#9888;&#65039; LE PIÈGE</span>Oublier le <span class="mono">- 1</span> ne provoque
+       <b>aucune erreur</b> : le symbole se pose simplement <b>à côté</b>.
+       C'est le bug le plus traître de tous.<br>
+       Et <span class="mono">plateau[9]</span> dans une liste de neuf →
+       <span class="mono">IndexError</span>, parce qu'elle s'arrête à 8.</div>
+<div class="bloc faire"><span class="t">&#9989; À ESSAYER, MAINTENANT</span>Crée une liste avec les prénoms de trois camarades, puis affiche
+       <span class="mono">liste[0]</span>, <span class="mono">liste[1]</span>,
+       <span class="mono">liste[2]</span>.<br>
+       Enfin, essaie <span class="mono">liste[3]</span> : lis le message rouge en entier.</div>
+<div class="pied">AcProKids Coding Camp &nbsp;·&nbsp; garde cette carte, tu en auras besoin</div>
+</body></html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Carte mémo 4</title>
+<style>
+ html,*{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-sizing:border-box}
+ @page{size:A4 portrait;margin:0}
+ body{margin:0;padding:9mm 10mm;font-family:"Trebuchet MS",Verdana,sans-serif;
+      font-size:13pt;color:#14142b;background:#fff;line-height:1.42}
+ .mono{font-family:"Courier New",monospace;font-weight:bold;background:#f0f0f6;
+       padding:.4mm 1.4mm;border-radius:1mm}
+ .band{color:#fff;border-radius:4mm;padding:5mm 7mm;margin-bottom:5mm}
+ .band .n{font-size:11pt;letter-spacing:2.4pt;font-weight:bold;opacity:.75}
+ .band h1{font-size:30pt;margin:1.5mm 0 0;line-height:1.1}
+ .regle{border-radius:3.4mm;padding:4.4mm 5.4mm;margin-bottom:5mm;font-size:15pt;
+        font-weight:bold;line-height:1.36;text-align:center}
+ .code{font-family:"Courier New",monospace;font-size:12.4pt;background:#12122a;color:#4fc3f7;
+       padding:4.4mm 5mm;border-radius:3mm;white-space:pre;line-height:1.46;margin-bottom:5mm}
+ .code i{color:#ffb74d;font-style:normal}
+ .code b{color:#9ccc65;font-weight:normal}
+ .bloc{border-radius:3.4mm;padding:4mm 5mm;margin-bottom:4.4mm;line-height:1.42}
+ .bloc .t{font-weight:bold;font-size:13.6pt;margin-bottom:1.8mm;display:block}
+ .piege{background:#fdeaea;border:.7mm solid #c0392b}
+ .piege .t{color:#c0392b}
+ .faire{background:#f2faf5;border:.7mm solid #2fb765}
+ .faire .t{color:#0c5c29}
+ .pied{text-align:center;font-size:11pt;color:#777;margin-top:6mm}
+</style></head><body>
+<div class="band" style="background:#c2410c">
+  <div class="n">CARTE MÉMO N° 4</div>
+  <h1>&#128260; LA BOUCLE</h1>
+</div>
+<div class="regle" style="background:#fdeee4;color:#c2410c"><span style='font-size:17pt'>while</span> = TANT QUE &nbsp;·&nbsp; <span style='font-size:17pt'>!=</span> = est DIFFÉRENT de</div>
+<div class="code">total = 0            <i>LES BOITES DU DEPART</i>
+jours = 7            <i>sont DEHORS, avant la boucle</i>
+
+while jours != 0:
+    <i>... ce qui se repete est DECALE ...</i>
+    jours = jours - 1   <b>&lt;- SANS ELLE, ca ne s'arrete JAMAIS</b>
+
+print(total)         <i>le verdict : DEHORS, une seule fois</i></div>
+<div class="bloc piege"><span class="t">&#9888;&#65039; LE PIÈGE</span><span class="mono">total = 0</span> écrit <b>dans</b> la boucle remet le total
+       à zéro <b>à chaque tour</b> : à la fin, il ne reste que le dernier.<br>
+       <b>Ce qui doit se souvenir d'un tour à l'autre se crée DEHORS.</b></div>
+<div class="bloc faire"><span class="t">&#9989; À ESSAYER, MAINTENANT</span><b>Ctrl + C</b> arrête un programme devenu fou. Essaie-le pour de vrai :
+       écris une boucle <b>sans</b> la ligne qui fait avancer, lance-la, et arrête-la.<br>
+       Tu auras fabriqué ta première boucle infinie — <b>et tu sauras la tuer.</b></div>
+<div class="pied">AcProKids Coding Camp &nbsp;·&nbsp; garde cette carte, tu en auras besoin</div>
+</body></html>
