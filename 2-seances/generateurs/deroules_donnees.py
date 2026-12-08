@@ -489,7 +489,7 @@ SEANCES = [
 # =====================================================================
 {"num": 13, "dossier": "S13-le-jeu-dit-pourquoi",
  "titre": "Le jeu dit enfin pourquoi",
- "date": "samedi 5 décembre 2026",
+ "date": "à fixer — première séance après le congé",
  "objet_court":
  "La séance précédente a introduit le moyen d'enchaîner plusieurs conditions, mais elle n'a pas "
  "pu aller jusqu'à la mise en pratique sur machine. Celle-ci la reprend et la mène à son terme : "

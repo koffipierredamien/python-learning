@@ -23,8 +23,8 @@
 | **[S10](S10-revision-generale/revision-generale.md)** | 14 nov | **Révision générale** — *non terminée : deux manches sur cinq n'ont pas été faites* | ⚠️ partiel |
 | **[S11](S11-les-trois-chemins/fiche-de-seance.md)** | 21 nov | **`elif`** — *arrêtée à la page de l'algorithme : les apprenants n'avaient ni papier ni stylo* | ⚠️ partiel |
 | **[S12](S12-l-ascenseur/fiche-de-seance.md)** | 28 nov | **L'ascenseur repris avec toute la classe** — l'algorithme écrit **en nommant ses variables**, et **`while` introduit dans la foulée** | ✅ |
-| **[S13](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)** | 5 déc | La cascade dans **leur jeu** : il dira enfin **laquelle** des deux raisons | 🔜 **prête** |
-| 🎄 | **décembre** | **Congé.** Les séances s'arrêtent, [le suivi continue](suivi-de-decembre/LISEZ-MOI.md) — quatre envois, un par semaine | ✅ **prêt** |
+| 🎄 | **décembre** | **Congé.** Les séances s'arrêtent, [le suivi continue](suivi-de-decembre/LISEZ-MOI.md) — chaque mercredi, un questionnaire et un exercice | ✅ **prêt** |
+| **[S13](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)** | **au retour** | La cascade dans **leur jeu** : il dira enfin **laquelle** des deux raisons | 🔜 **prête, non jouée** |
 
 ### Ce que la classe sait faire, au 2 décembre
 
@@ -75,9 +75,9 @@ chaque semaine, sur ce qui a été réellement compris.
 
 ## 3. La séance 13 — [« Le jeu dit enfin pourquoi »](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)
 
-> ℹ️ **Si elle n'a pas pu être jouée avant le congé, elle attend telle quelle** : rien n'y
-> périme, puisqu'elle n'apporte aucune notion nouvelle. C'est la première séance au retour.
-> Dans ce cas, changez seulement la date de la fiche et du déroulé.
+> ℹ️ **Elle n'a pas été jouée le 5 décembre, et le congé a commencé avant.** Elle attend telle
+> quelle : rien n'y périme, puisqu'elle n'apporte aucune notion nouvelle. **C'est la première
+> séance au retour** — il n'y aura que la date à changer, dans la fiche et dans le déroulé.
 
 ### ⚠️ D'où elle part
 
@@ -147,15 +147,19 @@ Trois niveaux, dans cet ordre : les ⭐ **à l'intérieur de chaque atelier** ·
 (une image, une notion, à garder) et **une chose à faire**, en alternant téléphone et ordinateur
 pour que personne ne soit exclu deux semaines de suite.
 
-| Semaine | La carte | La chose à faire |
+| Mercredi | 🧠 Le questionnaire | ✍️ L'exercice |
 |---|---|---|
-| 1 | Texte ou nombre ? | 🧠 le **questionnaire de décembre** — 20 questions, **le premier qui contient la boucle** |
-| 2 | La cascade | 💰 **La Tirelire** — un programme à écrire, aucune consigne de code |
-| 3 | La liste et l'indice | ⚡ **Le Défi express** — 5 programmes, « qu'est-ce qui s'affiche ? », 10 min |
-| 4 | La boucle | 🏆 **Le Quiz de ta famille** — le projet des vacances |
+| 9 déc | n° 1 — le plus simple | 💰 **La Tirelire** — la boucle, et les boîtes qui se créent dehors |
+| 16 déc | n° 2 | 📋 **L'Appel** — chercher dans une liste, et la boîte témoin |
+| 23 déc | n° 3 | 🔒 **Le Code secret** — une boucle à **deux raisons de s'arrêter** |
+| 30 déc | n° 4 — le plus technique | 🏆 **Le Quiz de ta famille** — tout assembler |
 
-**Rien de neuf n'y est enseigné.** Et les quatre messages aux familles sont déjà rédigés : il n'y
-a qu'à coller.
+🔴 **Les quatre questionnaires balaient TOUT le parcours**, jamais la notion de la semaine :
+mêmes sept parties à chaque fois, seules les questions changent. **La septième est l'algorithme**,
+et elle ne demande aucun code. Les exercices, eux, ont chacun leur angle — et tous les quatre
+exigent **deux photos : l'algorithme d'abord, l'écran ensuite.**
+
+**Rien de neuf n'y est enseigné.** Et les quatre messages aux familles sont déjà rédigés.
 
 > **La règle du mois :** à chaque enfant qui renvoie quelque chose, on répond **personnellement, le
 > jour même, en deux phrases**. C'est ça, le suivi — pas les documents.

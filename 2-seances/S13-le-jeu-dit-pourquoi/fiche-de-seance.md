@@ -20,7 +20,7 @@
 | | |
 |---|---|
 | **Numéro** | 13 / 22 |
-| **Date** | samedi 5 décembre 2026 · **12 h - 14 h** |
+| **Date** | **à fixer — la première séance après le congé** · 12 h - 14 h |
 | **Notion** | **Aucune nouvelle.** On pratique `elif` et **l'ordre des conditions** |
 | **Brique projet** | Le jeu ne dit plus « la case n'existe pas **ou** elle est déjà prise » : **il dit laquelle des deux** |
 | **Point de départ** | [`code/depart_eleves.py`](code/depart_eleves.py) — leur jeu, inchangé depuis la séance 9 |

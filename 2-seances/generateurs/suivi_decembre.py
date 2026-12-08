@@ -16,6 +16,31 @@ import feuille_simple as F
 BASE = os.path.join(F.RACINE, "suivi-de-decembre")
 
 # =====================================================================
+#  LE BLOC COMMUN A TOUTES LES FEUILLES D'EXERCICE
+#  L'algorithme n'est pas un conseil : c'est le PREMIER livrable, et il
+#  se rend AVANT le code. C'est la seule facon de verifier qu'il a bien
+#  ete ecrit avant, et non reconstitue apres coup.
+# =====================================================================
+RENDU = u"""<div class="fin" style="background:#f2faf5;border-color:#2fb765">
+<b style="color:#0c5c29">&#128248; DEUX PHOTOS, ET DANS CET ORDRE.</b><br>
+<b>1. Ton algorithme</b>, en français — <b>envoyé avant d'avoir écrit la moindre ligne de code.</b>
+Dans ton cahier, ou dans Thonny en commentaires.<br>
+<b>2. Ton écran</b>, quand le programme marche.<br>
+<b style="color:#0c5c29">La première compte autant que la seconde.</b> Un algorithme écrit après le
+code n'est plus un algorithme : c'est un résumé.
+</div>"""
+
+METHODE = u"""<div class="methode"><div class="t">&#9997; LA MÉTHODE — les quatre questions, avant la première ligne de code</div>
+<ol>
+  <li><b>De quoi mon programme doit-il se souvenir ?</b> Une boîte par chose, nommée tout de suite.</li>
+  <li><b>Lesquelles existent au départ ?</b> Celles-là s'écrivent <b>avant</b> la boucle.</li>
+  <li><b>Combien de chemins ?</b> Un par cas, en français, du plus précis au plus large.</li>
+  <li><b>Qu'est-ce qui se répète, et qu'est-ce qui n'arrive qu'une fois ?</b></li>
+</ol></div>"""
+
+
+
+# =====================================================================
 #  LES CARTES MEMO
 # =====================================================================
 STYLE_CARTE = """
@@ -230,9 +255,9 @@ OBJECTIF ATTEINT ! Bravo.
 <div class="fin" style="font-size:9.6pt">
 <b>Un piège, un seul, et il est redoutable</b> : si ton total repart à zéro chaque jour, tu finiras
 avec le montant du dernier jour au lieu de la somme. <b>Relis la carte mémo n° 4.</b>
-L'algorithme s'écrit dans ton cahier ou dans Thonny en commentaires, le code dessous. Quand les cinq
-essais tombent juste, <b>envoie une photo de ton écran</b>.
 </div>
+
+__RENDU__
 
 <h2 class="o">&#11088; LA QUESTION BONUS — et si on ne savait pas combien de jours ?</h2>
 
@@ -265,7 +290,8 @@ crée au même endroit que les autres.</p></div></div>
 </body></html>
 """ % F.STYLE
 
-F.construire(os.path.join(BASE, "semaine-2-la-tirelire"), "exercice-la-tirelire", TIRELIRE)
+F.construire(os.path.join(BASE, "semaine-1-la-tirelire"), "exercice-la-tirelire",
+             TIRELIRE.replace("__RENDU__", RENDU))
 
 
 # =====================================================================
@@ -322,7 +348,7 @@ for i, (code, q, _rep, _pq) in enumerate(DEFIS, start=1):
     corps += (u'<div class="defi"><div class="h"><span class="n">%d</span> &nbsp;</div>'
               u'<div class="c"><pre>%s</pre><div class="q">%s</div></div></div>\n' % (i, code, q))
 
-F.construire(os.path.join(BASE, "semaine-3-defi-express"), "defi-express",
+F.construire(os.path.join(BASE, "en-reserve-defi-express"), "defi-express",
  GAB_DEFI.format(style=F.STYLE, extra=STYLE_DEFI, titre=u"LE DÉFI EXPRESS", emoji=u"&#9889;",
    bandstyle=u"",
    chapo=u"Cinq programmes. Pour chacun : <b>qu'est-ce qui s'affiche&nbsp;?</b> "
@@ -339,7 +365,7 @@ for i, (code, q, rep, pq) in enumerate(DEFIS, start=1):
                   u'<div class="rep"><b>%s</b> &nbsp;—&nbsp; %s</div></div></div>\n'
                   % (i, code, rep, pq))
 
-F.construire(os.path.join(BASE, "semaine-3-defi-express"), "correction-defi-express",
+F.construire(os.path.join(BASE, "en-reserve-defi-express"), "correction-defi-express",
  GAB_DEFI.format(style=F.STYLE, extra=STYLE_DEFI + " .band{background:#0c5c29}"
                                   " .band .s{color:#d8f0e2}",
    titre=u"LE DÉFI EXPRESS", emoji=u"&#9989;", bandstyle=u"",
@@ -454,7 +480,7 @@ Celui qui y pense mérite qu'on le dise devant tout le monde.</div>
 </body></html>
 """ % F.STYLE
 
-F.construire(os.path.join(BASE, "semaine-2-la-tirelire"), "correction-la-tirelire", COR_TIRELIRE)
+F.construire(os.path.join(BASE, "semaine-1-la-tirelire"), "correction-la-tirelire", COR_TIRELIRE)
 
 
 # =====================================================================
@@ -542,14 +568,202 @@ tirelire.</b> Cherche pourquoi : c'est toute la différence entre comprendre et 
 <p><span class="demande">À la fin de chaque partie, retiens le <b>record</b></span> — le meilleur
 score obtenu depuis le début de la soirée — et affiche-le, avec le prénom de celui qui le détient.</p></div></div>
 
-<div class="fin" style="background:#f2faf5;border-color:#2fb765">
+<div class="fin">
 <b>Ce qu'on te demande vraiment, ce n'est pas un programme parfait.</b> C'est que quelqu'un de ta
 maison y joue pour de vrai, et que tu saches lui expliquer <b>une ligne au hasard</b> si on te la
-montre. <b>Envoie une photo de l'écran, et dis-nous qui a joué et quel score il a eu.</b>
+montre. <b>Dis-nous qui a joué et quel score il a eu.</b>
 </div>
+
+__RENDU__
 
 </body></html>
 """ % F.STYLE
 
-F.construire(os.path.join(BASE, "semaine-4-projet-des-vacances"),
-             "projet-le-quiz-de-la-famille", PROJET)
+F.construire(os.path.join(BASE, "semaine-4-le-quiz-de-la-famille"),
+             "projet-le-quiz-de-la-famille", PROJET.replace("__RENDU__", RENDU))
+
+
+# =====================================================================
+#  SEMAINE 2  -  L'APPEL
+# =====================================================================
+APPEL = u"""<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>L'Appel</title>
+<style>%s
+ body{font-size:10.2pt}
+ .row > div{min-width:0}
+ .bareme table{table-layout:fixed} .bareme td.n{width:34%%}
+</style></head><body>
+
+<div class="band">
+  <h1>&#128203; L'APPEL</h1>
+  <div class="s">Chercher un nom dans une liste, et dire <b>à quelle place</b> il se trouve.
+    <b>Personne ne te dit quoi taper</b> : on te dit ce que le programme doit faire.</div>
+</div>
+
+%s
+
+<div class="ctx">La classe compte cinq élèves, et le programme les connaît déjà :<br>
+<span class="mono">classe = ["Ama", "Kofi", "Sara", "Yao", "Awa"]</span><br>
+Tu demandes un prénom, et le programme répond s'il est dans la classe — <b>et à quelle place</b>.
+La première place est la <b>place 1</b>, pas la place 0.</div>
+
+<div class="row">
+  <div class="bareme"><div class="t">&#128221; CE QUE LE PROGRAMME DOIT FAIRE</div>
+    <table>
+      <tr><td class="n">le prénom est dans la liste</td><td><b>Ama</b> est dans la classe, a la place <b>1</b>.</td></tr>
+      <tr><td class="n">il n'y est pas</td><td><b>Zoe</b> n'est pas dans la classe.</td></tr>
+      <tr><td class="n">la place</td><td>c'est le <b>rang de l'élève</b>, de 1 à 5 — pas le numéro de la liste</td></tr>
+    </table></div>
+  <div class="ecran"><div class="t">&#9989; CE QUE ÇA DONNE À L'ÉCRAN</div>
+<pre>========================================
+              L'APPEL
+========================================
+
+La classe compte 5 eleves.
+
+Quel nom cherches-tu ? <b>Sara</b>
+
+Sara est dans la classe, a la place 3.
+========================================</pre></div>
+</div>
+
+<div class="essais"><div class="t">&#127919; LES CINQ ESSAIS QUI DOIVENT TOMBER JUSTE</div>
+<table>
+  <tr><th style="width:16%%">Je cherche</th><th>Ce que le programme doit répondre</th></tr>
+  <tr><td class="n">Ama</td><td>est dans la classe, a la place <b>1</b> &nbsp;·&nbsp; <i>la première</i></td></tr>
+  <tr><td class="n">Awa</td><td>est dans la classe, a la place <b>5</b> &nbsp;·&nbsp; <i>la dernière</i></td></tr>
+  <tr><td class="n">Sara</td><td>est dans la classe, a la place <b>3</b></td></tr>
+  <tr><td class="n">Zoe</td><td>n'est pas dans la classe</td></tr>
+  <tr><td class="n">ama</td><td>n'est pas dans la classe &nbsp;·&nbsp; <b>la minuscule compte</b></td></tr>
+</table></div>
+
+<div class="fin" style="font-size:9.8pt">
+<b>Deux de ces cinq essais piègent presque tout le monde</b> — à toi de voir lesquels.
+<br><br>
+<b>Une question à te poser avant de taper :</b> comment ton programme fera-t-il pour se souvenir,
+à la fin, qu'il a trouvé quelque chose — ou qu'il n'a rien trouvé du tout ?
+<b>Il lui faut une boîte pour ça.</b> À toi de décider ce qu'elle contient au départ.
+</div>
+
+<div class="saut"></div>
+
+<h2 class="o">&#11088; SI TU AS FINI</h2>
+
+<div class="q"><div class="h"><span class="n">&#11088;</span> Toute la liste d'un coup</div>
+<div class="c"><p><span class="demande">Affiche l'appel complet</span>, une ligne par élève :
+<span class="mono">1 - Ama</span>, <span class="mono">2 - Kofi</span>, et ainsi de suite jusqu'à
+<span class="mono">5 - Awa</span>.</p>
+<p><b>Sans recopier cinq fois la même ligne</b>, bien sûr.</p></div></div>
+
+<div class="q"><div class="h"><span class="n">&#11088;&#11088;</span> Compter les absents</div>
+<div class="c"><p>On demande cinq prénoms à la suite, et le programme annonce à la fin
+<b>combien étaient dans la classe</b> et <b>combien n'y étaient pas</b>.</p>
+<p><span class="demande">Où créer les deux compteurs ?</span> Tu connais déjà la réponse —
+et tu sais pourquoi.</p></div></div>
+
+%s
+
+</body></html>
+""" % (F.STYLE, METHODE, RENDU)
+
+F.construire(os.path.join(BASE, "semaine-2-l-appel"), "exercice-l-appel", APPEL)
+
+
+# =====================================================================
+#  SEMAINE 3  -  LE CODE SECRET
+# =====================================================================
+SECRET = u"""<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Le Code secret</title>
+<style>%s
+ body{font-size:10.2pt}
+ .row > div{min-width:0}
+ .bareme table{table-layout:fixed} .bareme td.n{width:40%%}
+</style></head><body>
+
+<div class="band">
+  <h1>&#128274; LE CODE SECRET</h1>
+  <div class="s">Un coffre, un code, et <b>trois essais</b>. Celui-là est le plus technique du mois :
+    la boucle devra s'arrêter pour <b>deux raisons différentes</b>.</div>
+</div>
+
+%s
+
+<div class="ctx">Le coffre s'ouvre avec le code <span class="mono">GEEK2026</span>. On a droit à
+<b>trois essais</b>.<br>
+Le programme demande le code, et recommence tant qu'il reste des essais — <b>mais il s'arrête
+immédiatement si le coffre s'ouvre</b>. À la fin, il annonce si le coffre est ouvert ou bloqué.</div>
+
+<div class="row">
+  <div class="bareme"><div class="t">&#128273; CE QUE LE PROGRAMME DOIT FAIRE</div>
+    <table>
+      <tr><td class="n">le code est juste</td><td>OUVERT ! Bravo. <b>et on s'arrête là</b></td></tr>
+      <tr><td class="n">le code est faux</td><td>Non. Il te reste <b>N</b> essai(s).</td></tr>
+      <tr><td class="n">au dernier essai raté</td><td>Non. Plus aucun essai.</td></tr>
+      <tr><td class="n">à la fin</td><td>Le coffre est <b>ouvert</b>, ou il est <b>bloque</b></td></tr>
+    </table></div>
+  <div class="ecran"><div class="t">&#9989; CE QUE ÇA DONNE À L'ÉCRAN</div>
+<pre>========================================
+           LE COFFRE
+========================================
+
+Tu as 3 essais pour ouvrir le coffre.
+
+Ton code : <b>GEEK2025</b>
+   Non. Il te reste 2 essai(s).
+
+Ton code : <b>GEEK2026</b>
+   OUVERT ! Bravo.
+
+========================================
+Le coffre est ouvert.
+========================================</pre></div>
+</div>
+
+<div class="essais"><div class="t">&#127919; LES CINQ ESSAIS QUI DOIVENT TOMBER JUSTE</div>
+<table>
+  <tr><th style="width:42%%">Ce que je tape</th><th>Ce qui doit se passer</th></tr>
+  <tr><td class="n" style="text-align:left">le bon code, du premier coup</td><td>OUVERT &nbsp;·&nbsp; <b>et il ne redemande rien</b></td></tr>
+  <tr><td class="n" style="text-align:left">faux, faux, puis le bon</td><td>OUVERT au troisième essai</td></tr>
+  <tr><td class="n" style="text-align:left">faux, faux, faux</td><td>Plus aucun essai, puis <b>BLOQUE</b></td></tr>
+  <tr><td class="n" style="text-align:left"><span class="mono">geek2026</span> en minuscules</td><td>refusé &nbsp;·&nbsp; <b>la majuscule compte</b></td></tr>
+  <tr><td class="n" style="text-align:left">faux, puis le bon</td><td>OUVERT &nbsp;·&nbsp; <b>et il ne pose pas la troisième question</b></td></tr>
+</table></div>
+
+<div class="fin" style="font-size:9.8pt">
+<b>Toute la difficulté est dans une seule ligne :</b> celle du <span class="mono">while</span>.
+Ta boucle doit s'arrêter pour <b>deux raisons</b> — ou bien les essais sont épuisés, ou bien le
+coffre est ouvert. <b>Comment écrit-on une condition qui surveille deux choses à la fois ?</b>
+Tu le sais déjà.
+<br><br>
+<b>Et une deuxième question, plus discrète :</b> un essai <b>réussi</b> doit-il coûter un essai ?
+Regarde bien où tu écris la ligne qui décompte.
+</div>
+
+<div class="saut"></div>
+
+<h2 class="o">&#11088; SI TU AS FINI</h2>
+
+<div class="q"><div class="h"><span class="n">&#11088;</span> L'indice</div>
+<div class="c"><p>Au dernier essai, <span class="demande">donne un indice</span> : affiche
+<b>la première lettre</b> du code. <span class="mono">secret[0]</span> te la donne — une chaîne de
+caractères se numérote <b>exactement comme une liste</b>, à partir de zéro.</p></div></div>
+
+<div class="q"><div class="h"><span class="n">&#11088;&#11088;</span> Le compteur de tentatives</div>
+<div class="c"><p>À la fin, <span class="demande">annonce en combien d'essais le coffre a été
+ouvert</span> — « ouvert au 2e essai ». <b>Attention :</b> tu comptes les essais faits, pas les
+essais restants. Ce n'est pas la même boîte.</p></div></div>
+
+<div class="q" style="border-color:#d79a00"><div class="h" style="background:#d79a00">
+<span class="n" style="background:#fff">&#11088;</span> Et la question qui prépare la suite</div>
+<div class="c"><p>Ta boucle s'arrête pour <b>deux raisons</b>. <b>Ton jeu de morpion aura
+exactement le même problème</b> : il devra s'arrêter quand le plateau est plein <b>ou</b> quand
+quelqu'un a gagné.</p>
+<p><span class="demande">Écris, en français, la condition de cette boucle-là.</span>
+Pas le code : la phrase.</p></div></div>
+
+%s
+
+</body></html>
+""" % (F.STYLE, METHODE, RENDU)
+
+F.construire(os.path.join(BASE, "semaine-3-le-code-secret"), "exercice-le-code-secret", SECRET)

@@ -29,8 +29,8 @@ mieux changer une ligne et relancer que refaire la mise en page à la main.
 | `cours_en_quiz.js` + `donnees_cours_s13.js` | **le cours en quiz** de la séance 13 : 38 diapos — la reprise, bâtie sur le travail fait à la maison | `S13-le-jeu-dit-pourquoi/a-projeter/` |
 | `feuille_simple.py` | *(pas un générateur : le moteur commun)* HTML → PDF → images, et la feuille de style des documents **qui ne sont pas imprimés** | — |
 | `exercice_le_climatiseur.py` | l'exercice **Le Climatiseur** et son corrigé : aucune consigne de code, et la question bonus sur `while` | `S12-l-ascenseur · a-envoyer/` |
-| `suivi_decembre.py` | **tout le pack du congé de décembre** : les 4 cartes mémo, La Tirelire, le Défi express et le projet des vacances, avec leurs corrigés | `suivi-de-decembre/` |
-| `quiz_decembre.py` | le **questionnaire de décembre** (20 questions) : tout le parcours, **boucle comprise** | `suivi-de-decembre/semaine-1-quiz/` |
+| `suivi_decembre.py` | **tout le pack du congé** : 4 cartes mémo, 4 exercices (La Tirelire · L'Appel · Le Code secret · Le Quiz de ta famille), le Défi express en réserve, et les corrigés | `suivi-de-decembre/` |
+| `quiz_decembre.py` | les **4 questionnaires de décembre**, 20 questions chacun : tout le parcours à chaque fois, **partie algorithme comprise** | `suivi-de-decembre/semaine-*/` |
 
 > `S08` (le TP) a des documents écrits à la main, pas générés :
 > ses `.html` sont dans `a-imprimer/sources/`.

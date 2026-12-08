@@ -10,7 +10,8 @@ de la première ligne de code jusqu'à l'application graphique jouable.
 | **Format** | 2 h, chaque samedi de **12 h à 14 h** · 22 séances, ouvertes par un temps de prière |
 | **Encadrement** | 2 enseignants — **un par classe**, les deux classes en parallèle |
 | **Outils** | Python 3 · Thonny · Tkinter — gratuits, sans internet |
-| **Prochaine séance** | **Séance 13**, samedi 5 décembre 2026 — [tout est prêt](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md) |
+| **En ce moment** | 🎄 **Congé de décembre** — [le suivi continue](2-seances/suivi-de-decembre/LISEZ-MOI.md), un questionnaire et un exercice chaque mercredi |
+| **Au retour** | **Séance 13** — [prête, il n'y a qu'à fixer la date](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md) |
 | **Où nous en sommes** | douze séances · [la carte du terrain](2-seances/PLAN.md), refaite le 2 décembre |
 
 ---
@@ -27,7 +28,7 @@ de la première ligne de code jusqu'à l'application graphique jouable.
 
 ---
 
-## Samedi : la séance 13 — « Le jeu dit enfin pourquoi »
+## Au retour : la séance 13 — « Le jeu dit enfin pourquoi »
 
 👉 **[2-seances/S13-le-jeu-dit-pourquoi/](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md)**
 
@@ -49,7 +50,7 @@ et pourquoi le dépôt a été réordonné. **On prépare désormais la séance 
 
 | J'ai besoin de… | C'est ici |
 |---|---|
-| **Tout projeter samedi** | 📺 [**Le cours en quiz**](2-seances/S13-le-jeu-dit-pourquoi/a-projeter/cours-en-quiz.pptx) — **38 diapos**, de la prière à la clôture |
+| **Tout projeter** | 📺 [**Le cours en quiz**](2-seances/S13-le-jeu-dit-pourquoi/a-projeter/cours-en-quiz.pptx) — **38 diapos**, de la prière à la clôture |
 | **Écrire un algorithme avec eux** | 📦 [**La méthode du tableau**](2-seances/S12-l-ascenseur/fiche-de-seance.md) — nommer ses boîtes avant d'écrire une ligne. C'est la vraie acquisition du 28 novembre |
 | Animer la séance | [📖 La fiche du jour](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md) — minute par minute, avec ce qu'on dit |
 | Imprimer | 🖨️ [La liste du jour](2-seances/S13-le-jeu-dit-pourquoi/a-imprimer/quantites-et-formats.md) · [l'aide-mémoire 1 page](2-seances/S13-le-jeu-dit-pourquoi/a-imprimer/1-aide-memoire.pdf) |
@@ -57,7 +58,7 @@ et pourquoi le dépôt a été réordonné. **On prépare désormais la séance 
 | Préparer les postes | [`code/depart_eleves.py`](2-seances/S13-le-jeu-dit-pourquoi/code/depart_eleves.py) · le Filet : [le code officiel](2-seances/S13-le-jeu-dit-pourquoi/code/code_officiel_fin_de_seance.py) |
 | Occuper un élève qui a fini avant les autres | 🧠 [**Les missions autonomes**](2-seances/missions-autonomes/LISEZ-MOI.md) — un cahier des charges, pas des étapes : il écrit l'algorithme, puis le code |
 | Faire réviser à la maison | 🧠 [**Le quiz de rappel**](2-seances/S11-les-trois-chemins/a-envoyer/travail-de-la-semaine.md) — 20 questions, corrigées automatiquement, de la première séance jusqu'à l'ordre des conditions |
-| **Tenir le lien pendant le congé de décembre** | 🎄 [**Le suivi du mois**](2-seances/suivi-de-decembre/LISEZ-MOI.md) — quatre envois prêts, quatre cartes mémo, et les messages aux familles déjà rédigés |
+| **Tenir le lien pendant le congé de décembre** | 🎄 [**Le suivi du mois**](2-seances/suivi-de-decembre/LISEZ-MOI.md) — **chaque mercredi un questionnaire et un exercice**, quatre fois, messages aux familles compris |
 | Donner du travail entre deux séances | 🌡️ [**Le Climatiseur**](2-seances/S12-l-ascenseur/a-envoyer/exercice-le-climatiseur.pdf) — aucune consigne de code, et **une question bonus sur `while`** · [son corrigé](2-seances/S12-l-ascenseur/a-envoyer/correction-le-climatiseur.pdf) · avant lui : 🏅 [La Médaille](2-seances/S11-les-trois-chemins/a-envoyer/exercice-la-medaille.pdf) |
 | Afficher au mur | 📌 [**L'affiche du trimestre**](2-seances/a-afficher/LISEZ-MOI.md) — une case à cocher par samedi, et le message aux familles |
 | Envoyer au responsable | 📋 [Le déroulé de la séance](2-seances/S13-le-jeu-dit-pourquoi/a-envoyer/deroule-seance-13.pdf) — une page, sans code ni jargon |
@@ -134,15 +135,15 @@ le concours de design · la Nuit du bug · le **tournoi XO et la démo aux famil
 - [x] **Séance 12 — faite** : l'ascenseur repris avec toute la classe, **l'algorithme en variables**, et **`while` introduit** — [le compte rendu](2-seances/S12-l-ascenseur/fiche-de-seance.md)
       - [x] le code de la classe transcrit et exécuté, avec les deux points à reprendre
       - [x] l'exercice **Le Climatiseur** et son corrigé, envoyés derrière
-- [x] **Séance 13 — samedi 5 décembre : prête** — [la fiche](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md)
+- [x] **Séance 13 — prête, non jouée** (le congé a commencé avant) — [la fiche](2-seances/S13-le-jeu-dit-pourquoi/fiche-de-seance.md)
       - [x] **le cours en quiz** : 38 diapos, 4 manches, 2 ateliers au clavier
       - [x] aide-mémoire, liste d'impression, les cinq corrigés exécutés, et le déroulé pour le responsable
 - [x] 1 mission autonome (l'algorithme d'abord, le code ensuite) pour les élèves en avance
 - [x] L'affiche du trimestre, le classeur, le dictionnaire des erreurs, les grades et le Mur de Mission
 - [x] **Les générateurs** : diaporamas, quiz, fiches, déroulés, aide-mémoires, exercices — [mode d'emploi](2-seances/generateurs/LISEZ-MOI.md)
 - [x] **Le suivi du congé de décembre** — [le mode d'emploi](2-seances/suivi-de-decembre/LISEZ-MOI.md)
-      - [x] **4 cartes mémo** à garder : texte ou nombre · la cascade · la liste et l'indice · la boucle
-      - [x] un **questionnaire de 20 questions**, le premier qui contient la boucle, corrigé automatiquement
-      - [x] l'exercice **La Tirelire**, le **Défi express** (5 programmes, 10 min) et le **projet des vacances**
+      - [x] **4 questionnaires de 20 questions**, un par mercredi — chacun balaie **tout le parcours**, avec une partie entière sur **l'algorithme**
+      - [x] **4 exercices** : La Tirelire · L'Appel · Le Code secret · Le Quiz de ta famille — tous **sans consigne de code**, et tous exigeant l'algorithme **avant** le code
+      - [x] **4 cartes mémo** à garder, et le **Défi express** en réserve
       - [x] les **quatre messages aux familles**, prêts à coller
 - [ ] La suite : le gagnant, le tournoi, puis l'interface graphique — **chacune préparée la semaine où elle arrive**

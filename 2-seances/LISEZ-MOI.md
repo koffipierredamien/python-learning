@@ -16,7 +16,7 @@ Une séance = un dossier. Tout ce qui la concerne est dedans, et rien d'autre.
 | **[S10 — Révision générale](S10-revision-generale/fiche-de-seance.md)** · samedi 14 novembre 2026 | *(séance de consolidation, **non terminée**)* | le cours en quiz : cartes + ateliers au clavier |
 | **[S11 — Trois chemins au lieu de deux](S11-les-trois-chemins/fiche-de-seance.md)** · samedi 21 novembre 2026 | *(interrompue à la diapo de l'algorithme : ni papier ni stylo)* | **`elif`** · l'ordre des conditions |
 | **[S12 — L'ascenseur, et la boucle qui arrive toute seule](S12-l-ascenseur/fiche-de-seance.md)** · samedi 28 novembre 2026 | *(la mission de l'ascenseur, reprise avec toute la classe)* | **écrire un algorithme en nommant ses variables** · **`while`** · `!=` |
-| **[S13 — Le jeu dit enfin pourquoi](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)** · samedi 5 décembre 2026 | Le jeu dit **laquelle** des deux raisons il refuse un coup | *(rien de neuf)* la cascade **pratiquée dans le jeu** |
+| **[S13 — Le jeu dit enfin pourquoi](S13-le-jeu-dit-pourquoi/fiche-de-seance.md)** · *prête, à jouer au retour du congé* | Le jeu dit **laquelle** des deux raisons il refuse un coup | *(rien de neuf)* la cascade **pratiquée dans le jeu** |
 | S14 à S22 | *se préparent une semaine à la fois — voir [le plan](PLAN.md)* | |
 
 > 🧠 **[Les missions autonomes](missions-autonomes/LISEZ-MOI.md)** — pour l'élève qui a fini avant
@@ -36,10 +36,11 @@ Une séance = un dossier. Tout ce qui la concerne est dedans, et rien d'autre.
 > chaque semaine. Avec le message d'annonce aux familles.
 
 > 🎄 **[Le suivi du mois de décembre](suivi-de-decembre/LISEZ-MOI.md)** — pour le congé :
-> **quatre envois, un par semaine**, une carte mémo + une chose à faire à chaque fois, en
-> alternant téléphone et ordinateur. Les quatre messages aux familles sont déjà écrits.
-> **Rien de neuf n'y est enseigné** : on consolide jusqu'à la boucle, et on ne laisse pas le fil
-> se couper.
+> **chaque mercredi, un questionnaire et un exercice.** Les quatre questionnaires **balaient tout
+> le parcours** à chaque fois, et non la notion de la semaine ; chacun porte une partie entière sur
+> **l'algorithme**, qui ne demande aucun code. Les exercices, eux, ont chacun leur angle, et tous
+> exigent **deux photos : l'algorithme d'abord, l'écran ensuite**.
+> Les quatre messages aux familles sont déjà écrits.
 
 > 🗺️ **[Le plan](PLAN.md)** — où nous en sommes vraiment, ce que la classe sait faire au jour
 > d'aujourd'hui, et ce qui est prêt pour samedi prochain. Il est refait à chaque fois que la réalité
